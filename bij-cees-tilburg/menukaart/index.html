@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups/bij-cees-tilburg/menukaart/">
+<meta property="og:title" content="Menukaart | Bij Cees Tilburg">
+<meta property="og:description" content="De menukaart van Bij Cees aan de Paleisring in Tilburg: diner, kleine hap, bier, wijn, speciale koffies en meer, met alle prijzen.">
+<meta property="og:image" content="https://webjelle.github.io/mockups/bij-cees-tilburg/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups/bij-cees-tilburg/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menukaart | Bij Cees Tilburg</title>
+<meta name="description" content="De menukaart van Bij Cees aan de Paleisring in Tilburg: diner, kleine hap, bier, wijn, speciale koffies en meer, met alle prijzen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f4f3f0;
+  --merk:#d8b87c;        /* goud uit het logo */
+  --merk-donker:#c6a463;
+  --merk-tekst:#80622a;  /* goud dat leesbaar is op wit */
+  --tekst:#212121;       /* zwart uit het logo */
+  --zacht:#5c5a55;
+  --lijn:#e4e1da;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Mulish',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.2;color:var(--tekst)}
+h2{font-size:29px}
+@media(min-width:960px){h2{font-size:38px}}
+h3{font-size:21px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px/1 'Mulish',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:var(--tekst);transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--tekst);border-color:#fff}
+.btn--donker{background:var(--tekst);border-color:var(--tekst);color:#fff}
+.btn--donker:hover{background:#000;border-color:#000}
+.btn--lijn{background:transparent;border-color:var(--tekst);color:var(--tekst)}
+.btn--lijn:hover{background:var(--tekst);color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header: zelfde zwart als het logo, zodat het logo erin opgaat */
+.nav{position:sticky;top:0;z-index:50;background:#222}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo img{height:34px;width:auto}
+.menu{display:none;list-style:none;gap:32px}
+.menu a{text-decoration:none;font-size:16.5px;font-weight:700;color:#fff}
+.menu a:hover{color:var(--merk)}
+.menu a[aria-current]{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:4px}
+.nav .btn{padding:11px 16px;font-size:14.5px}
+.hamburger{width:40px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--merk);border-radius:2px}
+.mobiel-menu{display:none;background:#222;border-top:1px solid rgba(255,255,255,.14)}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:#fff;border-bottom:1px solid rgba(255,255,255,.14)}
+.mobiel-menu a[aria-current]{color:var(--merk)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:44px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+}
+
+/* banner */
+.hero{position:relative;padding:0;color:#fff;overflow:hidden;background:#212121}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(33,33,33,.86) 0%,rgba(33,33,33,.62) 42%,rgba(33,33,33,.06) 76%)}
+.hero .wrap{position:relative;z-index:1;min-height:600px;display:flex;flex-direction:column;justify-content:center;padding-top:64px;padding-bottom:64px}
+.hero h1{color:#fff;font-size:56px;max-width:620px;margin-bottom:16px}
+.hero p{max-width:540px;font-size:19.5px;color:#f3efe6;margin-bottom:26px}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#212121}
+  .hero>img{height:86%;object-position:50% 30%;filter:brightness(1.08) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(33,33,33,0) 0%,rgba(33,33,33,0) 36%,rgba(33,33,33,.72) 60%,#212121 86%)}
+  .hero .wrap{min-height:0;display:block;padding-top:76vw;padding-bottom:28px}
+  .hero h1{font-size:30px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .knoppen{gap:10px;flex-wrap:nowrap}
+  .hero .btn{padding:14px 16px;font-size:15px;flex:1 1 auto}
+  .d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk-donker)}
+}
+
+/* vier redenen */
+.tegels{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tegel{display:flex;flex-direction:column;background:#fff;border:1px solid var(--lijn);border-radius:var(--r);padding:18px 16px;text-decoration:none;transition:border-color .2s,transform .2s}
+a.tegel:hover{border-color:var(--merk-donker);transform:translateY(-2px)}
+.tegel h3{font-size:19px;margin-bottom:6px}
+.tegel p{font-size:15px;line-height:1.5;color:var(--zacht)}
+@media(min-width:960px){
+  .tegels{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .tegel{padding:26px 24px}
+  .tegel h3{font-size:23px}
+  .tegel p{font-size:16px}
+}
+
+/* foto + tekst */
+.duo{display:grid;gap:24px;align-items:center}
+.duo>img,.duo-foto img{width:100%;border-radius:var(--r);object-fit:cover}
+.duo p+p{margin-top:12px}
+.duo h2{margin-bottom:14px}
+@media(min-width:860px){
+  .duo{grid-template-columns:1fr 1fr;gap:56px}
+  .duo--om>:first-child{order:2}
+}
+.foto-bord{aspect-ratio:2000/890}
+.foto-45{aspect-ratio:4/5}
+@media(max-width:719px){.foto-45{aspect-ratio:4/3.6}}
+
+/* poort */
+.poort-fotos{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.poort-fotos figure{margin:0}
+.poort-fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r)}
+.poort-fotos figcaption{font-size:14.5px;font-weight:700;margin-top:8px}
+.poort-fotos--adres img{object-position:50% 40%}
+
+/* menu */
+.gerechten{list-style:none}
+.gerechten li{padding:9px 0;border-bottom:1px solid var(--lijn)}
+.gerechten li:last-child{border-bottom:0}
+.regel{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-weight:700}
+.regel span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.gerechten small{display:block;font-size:14.5px;line-height:1.45;color:var(--zacht);margin-top:2px;padding-right:56px}
+.tip .regel span:first-child::after{content:"Tip";margin-left:8px;background:var(--merk);padding:2px 8px;border-radius:999px;font-size:12px;font-weight:800;vertical-align:2px}
+.menu-groep h3{font-size:23px;margin-bottom:6px}
+.menu-kolommen{display:grid;gap:36px}
+@media(min-width:860px){.menu-kolommen{grid-template-columns:1fr 1fr;gap:36px 64px;align-items:start}}
+.menu-noot{font-size:14.5px;color:var(--zacht);margin-top:22px}
+
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:800;font-size:16.5px;color:var(--merk-tekst);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--tekst)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* review */
+.review{margin-top:22px;background:#fff;border-left:4px solid var(--merk);border-radius:0 var(--r) var(--r) 0;padding:16px 20px}
+.review q{quotes:none;display:block;font-family:'Playfair Display',Georgia,serif;font-size:19px;line-height:1.4}
+.review cite{display:block;font-style:normal;font-size:14px;color:var(--zacht);margin-top:8px}
+
+/* feitenkaartjes */
+.feiten{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.feit b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:20px;line-height:1.2}
+.feit span{font-size:14.5px;color:var(--zacht)}
+
+/* kaart in merkkleur */
+.goudkaart{background:var(--merk);border-radius:18px;padding:26px 24px;display:grid;gap:16px;margin-top:36px}
+.goudkaart h2,.goudkaart h3{font-size:26px}
+.goudkaart p{margin-top:6px}
+@media(min-width:860px){
+  .goudkaart{grid-template-columns:1fr auto;align-items:center;padding:34px 40px;gap:40px}
+  .goudkaart h2,.goudkaart h3{font-size:31px}
+}
+
+/* paginakop */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:#212121}
+.paginakop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(33,33,33,.86) 0%,rgba(33,33,33,.6) 45%,rgba(33,33,33,.08) 78%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+.paginakop h1{color:#fff;font-size:46px;max-width:640px;margin-bottom:12px}
+.paginakop p{max-width:560px;font-size:18.5px;color:#f3efe6;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{height:72%;filter:brightness(1.06) saturate(1.05)}
+  .paginakop::after{background:linear-gradient(180deg,rgba(33,33,33,0) 0%,rgba(33,33,33,0) 34%,rgba(33,33,33,.75) 56%,#212121 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{font-size:28px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .knoppen{gap:10px;flex-wrap:nowrap}
+  .paginakop .btn{padding:13px 16px;font-size:15px;flex:1 1 auto}
+}
+
+@media(max-width:719px){.paginakop>img.kop-feest{object-position:50% 22%}}
+
+/* soorten feest + stappen + sfeer */
+.soorten{display:grid;gap:12px}
+.soort{border:1px solid var(--lijn);border-radius:var(--r);padding:20px 22px;background:#fff}
+.soort h3{margin-bottom:6px}
+.soort p{font-size:16px;color:var(--zacht)}
+@media(min-width:860px){.soorten{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.sfeer{display:grid;gap:16px}
+.sfeer img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+@media(min-width:720px){.sfeer{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stappen{list-style:none;display:grid;gap:16px;counter-reset:s}
+.stappen li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.stappen li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--merk);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px}
+.stappen h3{font-size:20px;margin-bottom:3px}
+.stappen p{font-size:16px;color:var(--zacht)}
+@media(min-width:860px){.stappen{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
+
+/* contact */
+.contact-grid{display:grid;gap:16px}
+@media(min-width:860px){.contact-grid{grid-template-columns:1.1fr 1fr;gap:24px}}
+.contact-kaart{background:var(--merk);border-radius:18px;padding:26px 24px}
+.contact-kaart h2{margin-bottom:8px}
+.contact-kaart>p{margin-bottom:18px}
+.contact-kaart .knoppen{margin-bottom:20px}
+.contact-kaart .knoppen .btn{flex:1 1 150px}
+.contact-lijst{list-style:none;border-top:1px solid rgba(33,33,33,.22);padding-top:14px;font-weight:600}
+.contact-lijst li{padding:3px 0}
+.contact-lijst a{text-underline-offset:3px}
+.tijden-kaart{background:#fff;border:1px solid var(--lijn);border-radius:18px;padding:26px 24px}
+.tijden-kaart h3{font-size:23px;margin-bottom:10px}
+.tijden{list-style:none}
+.tijden li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--lijn)}
+.tijden li:last-child{border-bottom:0}
+.tijden span:last-child{font-weight:700}
+@media(min-width:860px){.contact-kaart,.tijden-kaart{padding:34px 36px}}
+
+/* footer */
+footer{background:#fff;border-top:1px solid var(--lijn);padding:28px 0 22px;font-size:15px;color:var(--zacht)}
+.voet{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.voet a{text-underline-offset:3px}
+.voorbeeld{font-size:12.5px;margin-top:14px;color:#8a8780}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="Bij Cees, naar de homepage"><img src="../img/3c5670cfe117.jpg" alt="Bij Cees: lunch, diner, borrel, feest"></a>
+    <ul class="menu">
+      <li><a href="../menukaart/" aria-current="page">Menukaart</a></li>
+      <li><a href="../feesten/">Feesten &amp; borrels</a></li>
+      <li><a href="../#over">Over ons</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact">Reserveren</a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobiel-menu" id="mobielMenu">
+    <a href="../menukaart/" aria-current="page">Menukaart</a>
+    <a href="../feesten/">Feesten &amp; borrels</a>
+    <a href="../#over">Over ons</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<!-- inhoud -->
+<section class="paginakop">
+  <img src="../img/daa90b1c59e3.jpg" alt="De gedekte tafels met ruitjeskleden en bloemen in het eetcafé">
+  <div class="wrap">
+    <h1>Onze menukaart</h1>
+    <p>Bourgondisch eten en een goed glas, voor een hapje, een borrel of een hele avond.</p>
+    <div class="knoppen">
+      <a class="btn" href="#contact">Reserveren</a>
+      <a class="btn btn--rand" href="#dranken">Dranken</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kop"><h2>Keuken</h2></div>
+    <div class="menu-kolommen">
+      <div class="menu-groep">
+        <h3>Diner</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Carpaccio</span><span>€ 12,50</span></div><small>Truffelmayo, pijnboompitjes, zongedroogde tomaat, parmezaan</small></li>
+          <li><div class="regel"><span>Verse soep</span><span>€ 6,50</span></div><small>Vraag welke soep we hebben! Geserveerd met brood</small></li>
+          <li><div class="regel"><span>Brood met smeersels</span><span>€ 5,50</span></div></li>
+          <li><div class="regel"><span>Kipsaté</span><span>€ 17,50</span></div><small>2 botermalse stokken, kroepoek, salade en friet</small></li>
+          <li><div class="regel"><span>Gamba's a pil pil</span><span>€ 17,50</span></div><small>12 stuks, pepertje, knoflook, salade en friet</small></li>
+          <li><div class="regel"><span>Schnitzel</span><span>€ 17,50</span></div><small>Paprika, ui, salade en friet. Champignonsaus erbij? + € 1,50</small></li>
+          <li><div class="regel"><span>IJscoupe Bij Cees</span><span>€ 6</span></div><small>Schepijs, chocoladesaus, slagroom</small></li>
+        </ul>
+      </div>
+      <div class="menu-groep">
+        <h3>Kleine hap</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Frietje met</span><span>€ 4</span></div></li>
+          <li><div class="regel"><span>Frietje truffel &amp; parmezaan</span><span>€ 6,50</span></div></li>
+          <li><div class="regel"><span>Frikandel, kroket of bami</span><span>€ 3</span></div></li>
+          <li class="tip"><div class="regel"><span>Huisgemaakte gehaktbal</span><span>€ 5</span></div></li>
+          <li><div class="regel"><span>Broodje hamburger speciaal</span><span>€ 6</span></div></li>
+          <li><div class="regel"><span>Hotwings, 10 stuks</span><span>€ 12,50</span></div></li>
+          <li><div class="regel"><span>Torpedo garnaal, 10 stuks</span><span>€ 9</span></div></li>
+          <li><div class="regel"><span>Bitterballen, 10 stuks</span><span>€ 8</span></div></li>
+          <li><div class="regel"><span>Bittergarnituur, 10 stuks</span><span>€ 8</span></div></li>
+          <li><div class="regel"><span>Broodje warme ham satésaus</span><span>€ 8</span></div><small>Los broodje erbij? + € 1</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="dranken">
+  <div class="wrap">
+    <div class="kop"><h2>Dranken</h2></div>
+    <div class="menu-kolommen">
+      <div class="menu-groep">
+        <h3>Bier</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Tapbier</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Mazoutje</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Weizener</span><span>€ 4,40</span></div></li>
+          <li><div class="regel"><span>Bock (seizoen)</span><span>€ 4,40</span></div></li>
+          <li><div class="regel"><span>Liefmans</span><span>€ 4,40</span></div></li>
+          <li><div class="regel"><span>Radler</span><span>€ 4,40</span></div></li>
+          <li><div class="regel"><span>Alcoholvrij</span><span>€ 3,50</span></div></li>
+          <li><div class="regel"><span>Bij Cees tapbiertje</span><span>€ 4,50</span></div></li>
+        </ul>
+      </div>
+      <div class="menu-groep">
+        <h3>Speciale koffies</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Tilburgse koffie</span><span>€ 6</span></div></li>
+          <li><div class="regel"><span>Irish koffie</span><span>€ 6</span></div></li>
+          <li><div class="regel"><span>Spaanse koffie</span><span>€ 6</span></div></li>
+          <li><div class="regel"><span>Italiaanse koffie</span><span>€ 6</span></div></li>
+          <li><div class="regel"><span>Koffie &amp; Baileys</span><span>€ 6</span></div></li>
+        </ul>
+        <h3 style="margin-top:26px">Wijn en cocktails</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Wit droog, wit zoet, rosé, rood</span><span>€ 4,40</span></div></li>
+          <li><div class="regel"><span>Gin tonic</span><span>€ 7,50</span></div></li>
+          <li><div class="regel"><span>Tia tonic</span><span>€ 7,50</span></div></li>
+        </ul>
+      </div>
+      <div class="menu-groep">
+        <h3>Warme dranken</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Koffie</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Thee</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Cappuccino</span><span>€ 3,40</span></div></li>
+          <li><div class="regel"><span>Espresso</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Dubbele espresso</span><span>€ 3,90</span></div></li>
+          <li><div class="regel"><span>Latte macchiato</span><span>€ 3,60</span></div></li>
+          <li><div class="regel"><span>Chocomel met slagroom</span><span>€ 4,40</span></div></li>
+          <li><div class="regel"><span>Extra honing</span><span>€ 0,50</span></div></li>
+        </ul>
+        <h3 style="margin-top:26px">Koude dranken</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Coca-Cola, Zero, Fanta, Sprite</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Ice-tea, ice-tea green</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Tonic, bitter lemon</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Spa blauw, Spa rood</span><span>€ 2,90</span></div></li>
+          <li><div class="regel"><span>Red Bull</span><span>€ 4,50</span></div></li>
+          <li><div class="regel"><span>Chocomel, Fristi</span><span>€ 3</span></div></li>
+          <li><div class="regel"><span>Appelsap, jus d'orange</span><span>€ 3</span></div></li>
+          <li><div class="regel"><span>Ranja</span><span>€ 1,50</span></div></li>
+        </ul>
+      </div>
+      <div class="menu-groep">
+        <h3>Sterke drank</h3>
+        <ul class="gerechten">
+          <li><div class="regel"><span>Jack Daniel's, tequila, gin, wodka, Bacardi</span><span>€ 4,50</span></div></li>
+          <li><div class="regel"><span>Tia Maria, Baileys, Apfelkorn, amaretto</span><span>€ 4,50</span></div></li>
+          <li><div class="regel"><span>Schrobbelèr</span><span>€ 3,50</span></div></li>
+          <li><div class="regel"><span>Puntje, shotje of Flügel</span><span>€ 3</span></div></li>
+          <li><div class="regel"><span>40 shotjes of Flügeltjes</span><span>€ 111,11</span></div></li>
+          <li><div class="regel"><span>Mixdrank</span><span>€ 5,80</span></div></li>
+          <li><div class="regel"><span>Mixdrank &amp; Red Bull</span><span>€ 7,50</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="goudkaart" style="margin-top:0">
+      <div>
+        <h2>Iets te vieren?</h2>
+        <p>Vraag naar de mogelijkheden! Feesten, borrels en koffietafels regelen we graag samen met je.</p>
+      </div>
+      <a class="btn btn--donker" href="../feesten/">Feesten &amp; borrels</a>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-kaart">
+        <h2>Reserveren of iets vragen?</h2>
+        <p>Bel of app ons. Ook voor een feest of borrel denken we graag met je mee.</p>
+        <div class="knoppen">
+          <a class="btn btn--donker" href="tel:+31623363982"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Bel direct</a>
+          <a class="btn btn--lijn" href="https://wa.me/31682390724"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+        </div>
+        <ul class="contact-lijst">
+          <li>Telefoon: <a href="tel:+31623363982">06 23 36 39 82</a></li>
+          <li>WhatsApp: <a href="https://wa.me/31682390724">06 82 39 07 24</a></li>
+          <li>E-mail: <a href="mailto:info@bij-cees.nl">info@bij-cees.nl</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Bij+Cees+Paleisring+13+Tilburg" target="_blank" rel="noopener">Paleisring 13, 5038 WD Tilburg</a></li>
+        </ul>
+      </div>
+      <div class="tijden-kaart">
+        <h3>Openingstijden bar</h3>
+        <ul class="tijden">
+          <li><span>Maandag</span><span>op afspraak</span></li>
+          <li><span>Dinsdag</span><span>op afspraak</span></li>
+          <li><span>Woensdag</span><span>vanaf 14:00</span></li>
+          <li><span>Donderdag</span><span>vanaf 14:00</span></li>
+          <li><span>Vrijdag</span><span>vanaf 14:00</span></li>
+          <li><span>Zaterdag</span><span>vanaf 11:00</span></li>
+          <li><span>Zondag</span><span>vanaf 13:00</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="voet">
+      <span>Bij Cees · Lunch | Diner | Borrel | Feest</span>
+      <span>Paleisring 13, Tilburg · <a href="https://www.facebook.com/people/Bij-Cees/100063500633083/" target="_blank" rel="noopener">Facebook</a></span>
+    </div>
+    <p class="voorbeeld">Voorbeeldontwerp</p>
+  </div>
+</footer>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
