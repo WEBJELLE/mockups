@@ -352,6 +352,35 @@ body:has(#aanvraag) .cta-blok{display:none}
 .gemeente p{font-size:14.5px;line-height:1.6;color:var(--zacht);overflow-wrap:break-word}
 .reviews.vol{grid-template-columns:1fr}
 @media(min-width:720px){.reviews.vol{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== versie 4 ===== */
+.buiten{margin-top:24px;background:#fbecee;border:2px solid var(--merk);border-radius:var(--r);padding:20px 22px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.buiten h3{color:var(--merk-donker);font-size:21px;margin-bottom:2px}
+.buiten p{font-size:16px;font-weight:500}
+@media(max-width:719px){.buiten .btn{width:100%}}
+
+.review-actie{border:2px solid var(--merk)}
+.reviews.vol{margin-top:24px}
+.score+.review-actie{margin-top:0}
+
+.grote{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.grote li{background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:9px 18px;font-weight:600;font-size:16px}
+
+/* werkgebied: regels onder elkaar, zonder lege vlakken */
+.regio{border-top:1px solid var(--lijn)}
+.regio>div{padding:13px 0;border-bottom:1px solid var(--lijn)}
+.regio h2{font-size:17px;margin-bottom:2px}
+.regio p{font-size:15.5px;line-height:1.6;color:var(--zacht)}
+@media(min-width:720px){.regio>div{display:grid;grid-template-columns:290px 1fr;gap:24px;align-items:baseline}.regio h2{margin:0}}
+
+/* kort over ons op de homepage */
+.kort-over{display:grid;gap:20px;align-items:center}
+@media(min-width:900px){.kort-over{grid-template-columns:1.1fr 1fr;gap:56px}}
+.kort-over h2{margin-bottom:10px}
+.drie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.drie .feit{padding:14px 12px}
+@media(max-width:719px){.drie .feit b{font-size:16px}.drie .feit span{font-size:13px}}
+body:has(#werkgebied-home) .cta-blok{background:#fff;padding-top:48px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Walter Heeren Stofferingen", "url": "https://www.walterheerenstofferingen.nl/", "telephone": "+31651151839", "email": "info@walterheerenstofferingen.nl", "foundingDate": "1997", "address": {"@type": "PostalAddress", "streetAddress": "Florijnstraat 6D", "postalCode": "4879 AH", "addressLocality": "Etten-Leur", "addressCountry": "NL"}, "areaServed": ["Etten-Leur", "Breda", "Prinsenbeek", "Teteringen", "Bavel", "Ulvenhout", "Zevenbergen", "Zevenbergschen Hoek", "Klundert", "Willemstad", "Fijnaart", "Standdaarbuiten", "Noordhoek", "Langeweg", "Moerdijk", "Heijningen", "Oudenbosch", "Hoeven", "Oud Gastel", "Bosschenhoofd", "Stampersgat", "Rucphen", "Sint Willebrord", "Sprundel", "Zegge", "Schijf", "Zundert", "Rijsbergen", "Klein Zundert", "Wernhout", "Achtmaal", "Roosendaal", "Wouw", "Nispen", "Heerle", "Wouwse Plantage", "Bergen op Zoom", "Halsteren", "Lepelstraat", "Hoogerheide", "Steenbergen", "Dinteloord", "Kruisland", "Nieuw-Vossemeer", "Made", "Terheijden", "Wagenberg", "Hooge Zwaluwe", "Lage Zwaluwe", "Drimmelen", "Geertruidenberg", "Raamsdonksveer", "Oosterhout", "Dorst", "Den Hout", "Oosteind", "Dongen", "Chaam", "Alphen", "Galder", "Rijen", "Gilze", "Tilburg", "Waalwijk", "Dordrecht"]}</script>
 </head>
@@ -393,7 +422,7 @@ body:has(#aanvraag) .cta-blok{display:none}
   <img src="../img/dc7418162814.jpg" alt="Woonkamer met verticale lamellen">
   <div class="wrap">
     <h1>Raamdecoratie op maat</h1>
-    <p>Bepaal zelf hoeveel licht u binnenlaat. Wij meten in en monteren het voor u.</p>
+    <p>Bepaal zelf hoeveel licht u binnenlaat. Ook voor schuine dakramen. Wij meten in en monteren.</p>
     <div class="knoppen">
       <a class="btn btn--licht" href="../afspraak-maken/">Afspraak maken</a>
       <a class="btn btn--rand" href="https://wa.me/31651151839?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken." target="_blank" rel="noopener">WhatsApp</a>
@@ -406,10 +435,10 @@ body:has(#aanvraag) .cta-blok{display:none}
     <div class="producten">
       <article class="product"><img src="../img/b570fc5d2892.jpg" alt="Rolgordijnen" loading="lazy"><div><h3>Rolgordijnen</h3><p>Transparant, half transparant of verduisterend.</p></div></article>
       <article class="product"><img src="../img/8cb7b8143119.jpg" alt="Plissé en duette" loading="lazy"><div><h3>Plissé en duette</h3><p>Isolerend: in de zomer koeler, in de winter warmer.</p></div></article>
-      <article class="product"><img src="../img/ac8a430a2cf8.jpg" alt="Jaloezieën" loading="lazy"><div><h3>Jaloezieën</h3><p>Horizontaal of verticaal, ook van hout.</p></div></article>
+      <article class="product"><img src="../img/ac8a430a2cf8.jpg" alt="Horizontale jaloezieën" loading="lazy"><div><h3>Horizontale jaloezieën</h3><p>Zelf het licht regelen, ook in hout.</p></div></article>
+      <article class="product"><img src="../img/4781a7f35b2c.jpg" alt="Verticale jaloezieën" loading="lazy"><div><h3>Verticale jaloezieën</h3><p>Met lamellen die u open en dicht draait.</p></div></article>
       <article class="product"><img src="../img/dc1a71e74f02.jpg" alt="Vouwgordijnen" loading="lazy"><div><h3>Vouwgordijnen</h3><p>Lichte bediening en eenvoudig te onderhouden.</p></div></article>
       <article class="product"><img src="../img/470787e62d8f.jpg" alt="Paneelgordijnen" loading="lazy"><div><h3>Paneelgordijnen</h3><p>Ideaal voor een schuifpui of als ruimteverdeler.</p></div></article>
-      <article class="product"><img src="../img/62ba23703aca.jpg" alt="Voor elk raam" loading="lazy"><div><h3>Voor elk raam</h3><p>Ook voor schuine dakramen: jaloezie, rolgordijn of plissé.</p></div></article>
     </div>
   </div>
 </section>
