@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://webjelle.github.io/mockups/heeren-stofferingen-etten-leur/">
-<meta property="og:title" content="Walter Heeren Stofferingen | Vloeren, gordijnen en zonwering in Etten-Leur">
-<meta property="og:description" content="PVC, laminaat, tapijt, traplopers, gordijnen, raamdecoratie en zonwering. Gratis meten en vakkundig gelegd. Showroom in Etten-Leur, op afspraak. Sinds 1997.">
+<meta property="og:title" content="Stoffeerder Etten-Leur: vloeren, gordijnen &amp; zonwering | Walter Heeren">
+<meta property="og:description" content="Stoffeerder in Etten-Leur voor PVC, laminaat, tapijt, trappen, gordijnen, raamdecoratie en zonwering. Gratis inmeten, tot ca. 40 km. Maak een afspraak.">
 <meta property="og:image" content="https://webjelle.github.io/mockups/heeren-stofferingen-etten-leur/og.jpg">
 <meta property="og:image:secure_url" content="https://webjelle.github.io/mockups/heeren-stofferingen-etten-leur/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -14,8 +14,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Walter Heeren Stofferingen | Vloeren, gordijnen en zonwering in Etten-Leur</title>
-<meta name="description" content="PVC, laminaat, tapijt, traplopers, gordijnen, raamdecoratie en zonwering. Gratis meten en vakkundig gelegd. Showroom in Etten-Leur, op afspraak. Sinds 1997.">
+<title>Stoffeerder Etten-Leur: vloeren, gordijnen &amp; zonwering | Walter Heeren</title>
+<meta name="description" content="Stoffeerder in Etten-Leur voor PVC, laminaat, tapijt, trappen, gordijnen, raamdecoratie en zonwering. Gratis inmeten, tot ca. 40 km. Maak een afspraak.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -61,7 +61,16 @@ h3{font-size:20px}
 .nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
 .nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo img{height:36px;width:auto}
-.menu{display:none;list-style:none;gap:30px}
+.menu{display:none;list-style:none;gap:30px;align-items:center}
+.menu>li{position:relative}
+.menu .sub{display:none;position:absolute;top:100%;left:-18px;padding-top:16px}
+.menu .sub ul{list-style:none;background:#fff;border:1px solid var(--lijn);border-radius:14px;box-shadow:0 18px 40px rgba(35,31,32,.14);padding:8px;min-width:260px}
+.menu .sub a{display:block;padding:10px 14px;border-radius:9px;font-size:15.5px;box-shadow:none}
+.menu .sub a:hover,.menu .sub a[aria-current]{background:var(--grijs)}
+.menu>li:hover .sub,.menu>li:focus-within .sub{display:block}
+.pijl{display:inline-block;width:8px;height:8px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);margin-left:8px}
+.mobiel-menu a.in{padding-left:36px;font-weight:500;font-size:16px}
+.mobiel-menu{max-height:calc(100dvh - 60px);overflow-y:auto}
 .menu a{text-decoration:none;font-size:16.5px;font-weight:600;color:var(--tekst)}
 .menu a:hover{color:var(--merk)}
 .nav-rechts{display:flex;align-items:center;gap:6px}
@@ -121,73 +130,55 @@ h3{font-size:20px}
   .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
 }
 
-/* aanbod */
-.diensten{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(min-width:960px){.diensten{grid-template-columns:repeat(3,1fr);gap:20px}}
-.kaart{position:relative;background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;border:1px solid var(--lijn);box-shadow:0 10px 30px rgba(35,31,32,.06);transition:transform .25s,box-shadow .25s}
+/* aanbod: grote fotokaarten */
+.diensten{display:grid;gap:14px}
+@media(min-width:640px){.diensten{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.kaart{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--lijn);box-shadow:0 10px 30px rgba(35,31,32,.06);text-decoration:none;color:var(--tekst);transition:transform .25s,box-shadow .25s}
 .kaart:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(35,31,32,.12)}
-.kaart-foto{aspect-ratio:3/2;overflow:hidden;background:var(--grijs)}
+.kaart-foto{aspect-ratio:16/10;overflow:hidden;background:var(--grijs);position:relative}
 .kaart-foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.kaart:hover .kaart-foto img{transform:scale(1.05)}
-.kaart-body{padding:20px 20px 18px;display:flex;flex-direction:column;flex:1}
-.kaart-body h3{font-size:22px;margin-bottom:6px}
+.kaart:hover .kaart-foto img{transform:scale(1.04)}
+.label{position:absolute;left:12px;top:12px;background:var(--merk);color:#fff;font-size:13.5px;font-weight:700;border-radius:999px;padding:5px 12px;line-height:1.3}
+.kaart-body{padding:16px 20px 18px;display:flex;flex-direction:column;flex:1}
+.kaart-body h3{font-size:22px;margin-bottom:4px}
 .kaart-body p{font-size:15.5px;flex:1;color:var(--zacht);line-height:1.55}
-.prijs{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--lijn)}
-.prijs strong{font-size:15px;color:var(--tekst);font-weight:600}
-.lees{font-size:15px;font-weight:700;color:var(--merk);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.lees{margin-top:10px;font-size:15px;font-weight:700;color:var(--merk);display:inline-flex;align-items:center;gap:6px}
 .lees svg{width:16px;height:16px}
-.meer{position:absolute;inset:0;background:none;border:0;cursor:pointer;border-radius:16px}
-.meer:focus-visible{outline:2px solid var(--merk);outline-offset:2px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media(max-width:959px){
-  .kaart-foto{aspect-ratio:4/3}
-  .kaart-body{padding:12px 13px 12px}
-  .kaart-body h3{font-size:17.5px;margin-bottom:0}
-  .kaart-body p{display:none}
-  .prijs{flex-direction:column;align-items:flex-start;gap:3px;margin-top:4px;padding-top:0;border-top:0}
-  .prijs strong{font-size:13.5px;color:var(--zacht);font-weight:500}
-  .lees{font-size:13.5px;margin-top:4px}
-}
 
-/* popup */
-.popup{border:0;padding:0;margin:auto;width:min(880px,calc(100% - 32px));border-radius:20px;background:#fff;color:var(--tekst);overflow:hidden;box-shadow:0 24px 60px rgba(38,25,28,.4)}
-.popup::backdrop{background:rgba(38,25,28,.7)}
-.popup[open]{display:flex}
-.pop-grid{flex:1;position:relative;padding-left:40%}
-.pop-foto{position:absolute;left:0;top:0;width:40%;height:100%;object-fit:cover}
-.pop-rechts{display:flex;flex-direction:column;max-height:calc(100dvh - 48px)}
-.pop-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
-.pop-body{padding:36px 38px 10px}
-.pop-body h3{font-size:28px;margin-bottom:6px;padding-right:40px}
-.pop-sub{font-weight:700;color:var(--merk);margin-bottom:14px}
-.pop-body p{font-size:16.5px;margin-bottom:12px}
-.pop-body h4{font-size:18px;margin:18px 0 8px}
-.pop-lijst{list-style:none;display:grid;gap:7px;margin-bottom:8px}
-.pop-lijst li{position:relative;padding-left:22px;font-size:16px}
-.pop-lijst li::before{content:"";position:absolute;left:3px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--merk)}
-.pop-noot{font-size:15px!important;color:var(--zacht)}
-.pop-voet{padding:16px 38px calc(18px + env(safe-area-inset-bottom));background:#fff}
-.pop-dicht{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(35,31,32,.75);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2}
-.pop-dicht svg{width:20px;height:20px}
-@media(max-width:699px){
-  .popup{width:100%;max-width:100%;max-height:92dvh;margin:auto 0 0;border-radius:20px 20px 0 0}
-  .pop-grid{padding-left:0;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain}
-  .pop-foto{position:static;width:100%;height:200px}
-  .pop-rechts{max-height:none}
-  .pop-scroll{overflow:visible}
-  .pop-voet{position:sticky;bottom:0;padding:12px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--lijn)}
-  .pop-body{padding:22px 20px 6px}
-  .pop-body h3{font-size:24px;padding-right:0}
-  .pop-voet .btn{width:100%}
-}
-body.lock{overflow:hidden}
+/* productblokken op de subpagina's */
+.producten{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.producten{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.product{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden}
+.product img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.product div{padding:14px 16px 16px}
+.product h3{font-size:19px;margin-bottom:4px}
+.product p{font-size:15px;line-height:1.5;color:var(--zacht)}
+.product a{color:var(--merk);font-weight:700}
+@media(max-width:719px){.product div{padding:11px 12px 13px}.product h3{font-size:16.5px;hyphens:auto}.product p{font-size:14px}}
+.onder-noot{margin-top:22px;color:var(--zacht);font-size:16px;max-width:760px}
 
-/* werk */
-.galerij{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
-.galerij figure{margin:0}
-.galerij img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
-.galerij figcaption{font-size:14.5px;color:var(--zacht);margin-top:8px;line-height:1.4}
-@media(max-width:719px){.galerij img{aspect-ratio:4/5}}
+/* tekst + foto */
+.blok{display:grid;gap:24px;align-items:center}
+@media(min-width:900px){.blok{grid-template-columns:1fr 1fr;gap:52px}}
+.blok img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.blok h2{margin-bottom:12px}
+.blok p+p{margin-top:12px}
+.vinkjes{list-style:none;display:grid;gap:8px;margin-top:16px}
+.vinkjes li{position:relative;padding-left:24px}
+.vinkjes li::before{content:"";position:absolute;left:3px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--merk)}
+
+/* werkgebied */
+.plaatsen{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.plaatsen li{background:var(--grijs);border-radius:999px;padding:7px 15px;font-size:15.5px;font-weight:500}
+
+/* reviews: achterlaten */
+.alt .review{background:#fff;border:1px solid var(--lijn)}
+.review-actie{margin-top:24px;background:#fff;border:1px solid var(--lijn);border-radius:var(--r);padding:22px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.review-actie h3{margin-bottom:2px}
+.review-actie p{color:var(--zacht);font-size:15.5px}
+.btn--lijn{background:#fff;color:var(--tekst);border-color:var(--lijn)}
+.btn--lijn:hover{background:var(--grijs);border-color:var(--tekst);color:var(--tekst)}
+@media(max-width:719px){.review-actie .knoppen,.review-actie .btn{width:100%}}
 
 /* reviews */
 .score{display:flex;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap}
@@ -246,6 +237,8 @@ body.lock{overflow:hidden}
 .veld textarea{min-height:110px;resize:vertical}
 .veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(194,46,68,.15)}
 .velden .btn{width:100%}
+.twee-knoppen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:380px){.twee-knoppen{grid-template-columns:1fr}}
 
 /* doorklikken naar een subpagina */
 .verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:700;font-size:16.5px;color:var(--tekst);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
@@ -285,6 +278,11 @@ body.lock{overflow:hidden}
 .merken{margin-top:16px;font-size:15px;color:var(--zacht)}
 @media(max-width:719px){.blok-foto img{aspect-ratio:16/10}}
 
+@media(min-width:720px){
+  .paginakop.half>img{left:auto;right:0;width:52%}
+  .paginakop.half::after{background:linear-gradient(90deg,#26191c 0%,#26191c 48%,rgba(38,25,28,.45) 58%,rgba(38,25,28,0) 72%)}
+}
+
 /* footer */
 footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
 .f-grid{display:grid;gap:26px}
@@ -297,6 +295,7 @@ footer a:hover{color:var(--merk)}
 .f-links a,.f-links span{display:block;padding:2px 0}
 .f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Walter Heeren Stofferingen", "url": "https://www.walterheerenstofferingen.nl/", "telephone": "+31651151839", "email": "info@walterheerenstofferingen.nl", "foundingDate": "1997", "address": {"@type": "PostalAddress", "streetAddress": "Florijnstraat 6D", "postalCode": "4879 AH", "addressLocality": "Etten-Leur", "addressCountry": "NL"}, "areaServed": ["Etten-Leur", "Sint Willebrord", "Prinsenbeek", "Hoeven", "Rucphen", "Breda", "Zevenbergen", "Oudenbosch", "Zundert", "Roosendaal", "Oosterhout", "Bergen op Zoom", "Tilburg"]}</script>
 </head>
 <body>
 
@@ -304,8 +303,10 @@ footer a:hover{color:var(--merk)}
   <div class="wrap">
     <a href="./" aria-current="page" class="logo" aria-label="Walter Heeren Stofferingen, naar de homepage"><img src="img/71f12e800cab.png" alt="Walter Heeren Stofferingen"></a>
     <ul class="menu">
-      <li><a href="aanbod/">Aanbod</a></li>
-      <li><a href="./#werk">Ons werk</a></li>
+      <li><a href="./#aanbod">Aanbod<span class="pijl" aria-hidden="true"></span></a>
+        <div class="sub"><ul><li><a href="pvc-vloeren/">PVC vloeren</a></li><li><a href="vloeren/">Laminaat, tapijt &amp; vinyl</a></li><li><a href="trappen-traplopers/">Trappen &amp; traplopers</a></li><li><a href="gordijnen-vitrage/">Gordijnen &amp; vitrage</a></li><li><a href="raamdecoratie/">Raamdecoratie</a></li><li><a href="zonwering-horren/">Zonwering &amp; horren</a></li></ul></div>
+      </li>
+      <li><a href="./#reviews">Reviews</a></li>
       <li><a href="./#over">Over ons</a></li>
     </ul>
     <div class="nav-rechts">
@@ -315,24 +316,30 @@ footer a:hover{color:var(--merk)}
   </div>
   <nav class="mobiel-menu" id="mobielMenu">
     <a href="./" aria-current="page">Home</a>
-    <a href="aanbod/">Aanbod</a>
-    <a href="./#werk">Ons werk</a>
+    <a href="./#aanbod">Aanbod</a>
+    <a class="in" href="pvc-vloeren/">PVC vloeren</a>
+    <a class="in" href="vloeren/">Laminaat, tapijt &amp; vinyl</a>
+    <a class="in" href="trappen-traplopers/">Trappen &amp; traplopers</a>
+    <a class="in" href="gordijnen-vitrage/">Gordijnen &amp; vitrage</a>
+    <a class="in" href="raamdecoratie/">Raamdecoratie</a>
+    <a class="in" href="zonwering-horren/">Zonwering &amp; horren</a>
+    <a href="./#reviews">Reviews</a>
     <a href="./#over">Over ons</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact">Afspraak maken</a>
   </nav>
 </header>
 
 <main id="top">
 <!-- inhoud -->
-<section class="hero">
+<section class="hero" data-onderwerp="">
   <img src="img/c00a59a997b2.jpg" alt="De bus van Walter Heeren Stofferingen">
   <div class="wrap">
     <div class="hero-tekst">
       <h1>Uw woning mooi aangekleed, van vloer tot raam</h1>
-      <p>Vloeren, trappen, gordijnen en zonwering. Gratis gemeten en vakkundig gelegd<span class="d-only"> en gemonteerd, met alle kennis zelf in huis</span>. Showroom in Etten-Leur, op afspraak.</p>
+      <p>Uw stoffeerder in Etten-Leur<span class="d-only"> en omgeving</span>. Vloeren, trappen, gordijnen en zonwering, gratis ingemeten en vakkundig geplaatst.</p>
       <div class="knoppen">
         <a class="btn btn--licht" href="#contact">Afspraak maken</a>
-        <a class="btn btn--rand" href="https://wa.me/31651151839" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn--rand" href="https://wa.me/31651151839?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken." target="_blank" rel="noopener">WhatsApp</a>
       </div>
       <div class="hero-review">"Walter heeft met uitstekende zorg de vloer, tapijt &amp; gordijnen verzorgd, we zijn enorm tevreden over de service en oog voor detail. Een vakman op zijn best!"<b>Youri Gerritsen, via Google</b></div>
     </div>
@@ -343,84 +350,38 @@ footer a:hover{color:var(--merk)}
   <div class="wrap">
     <div class="kop">
       <h2>Alles voor de inrichting van uw woning</h2>
-      <p>Van de vloer tot de raamdecoratie en zonwering buiten. Wij adviseren, meten in en leggen of monteren het voor u.</p>
+      <p>Kies waar u naar op zoek bent. Wij adviseren, meten in en leggen of monteren het voor u.</p>
     </div>
     <div class="diensten">
-      <article class="kaart" data-dienst="vloeren">
-        <div class="kaart-foto"><img src="img/a096fc45021d.jpg" alt="Woonkamer met een lichte PVC-vloer" loading="lazy"></div>
-        <div class="kaart-body">
-          <h3>Vloeren</h3>
-          <p>PVC, laminaat, tapijt en vinyl. Wij egaliseren de ondervloer eerst, zodat uw vloer mooi vlak ligt.</p>
-          <div class="prijs"><strong>PVC · laminaat · tapijt</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        </div>
-        <button class="meer" type="button"><span class="sr">Meer over vloeren</span></button>
-      </article>
-      <article class="kaart" data-dienst="trappen">
-        <div class="kaart-foto"><img src="img/99bb00f84501.jpg" alt="Gestoffeerde draaitrap met tapijt" loading="lazy"></div>
-        <div class="kaart-body">
-          <h3>Trappen &amp; traplopers</h3>
-          <p>Uw trap stofferen of renoveren met tapijt of vinyl, of een traploper met bijpassende roedes.</p>
-          <div class="prijs"><strong>Stofferen · renoveren</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        </div>
-        <button class="meer" type="button"><span class="sr">Meer over trappen en traplopers</span></button>
-      </article>
-      <article class="kaart" data-dienst="gordijnen">
+      <a class="kaart" href="pvc-vloeren/">
+        <div class="kaart-foto"><img src="img/a096fc45021d.jpg" alt="Woonkamer met een lichte PVC-vloer" loading="lazy"><span class="label">Meest gekozen</span></div>
+        <div class="kaart-body"><h3>PVC vloeren</h3><p>Sterk en makkelijk te onderhouden. We egaliseren eerst de ondervloer.</p><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="kaart" href="vloeren/">
+        <div class="kaart-foto"><img src="img/479dd062d784.jpg" alt="Woonkamer met een donkere houtlook vloer" loading="lazy"></div>
+        <div class="kaart-body"><h3>Laminaat, tapijt &amp; vinyl</h3><p>Een ruime keuze in alle prijsklassen. Ook karpetten op maat.</p><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="kaart" href="gordijnen-vitrage/">
         <div class="kaart-foto"><img src="img/51cf82bde7a8.jpg" alt="Woonkamer met gordijnen en vouwgordijnen" loading="lazy"></div>
-        <div class="kaart-body">
-          <h3>Gordijnen &amp; vitrage</h3>
-          <p>Gordijnen, inbetweens, verduistering en vitrage, met alle plooien. Rails en roedes op maat.</p>
-          <div class="prijs"><strong>Op maat gemaakt</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        </div>
-        <button class="meer" type="button"><span class="sr">Meer over gordijnen en vitrage</span></button>
-      </article>
-      <article class="kaart" data-dienst="raamdecoratie">
-        <div class="kaart-foto"><img src="img/dc7418162814.jpg" alt="Woonkamer met verticale lamellen voor de ramen" loading="lazy"></div>
-        <div class="kaart-body">
-          <h3>Raamdecoratie</h3>
-          <p>Rolgordijnen, plissés, jaloezieën, vouwgordijnen, paneelgordijnen en oplossingen voor dakramen.</p>
-          <div class="prijs"><strong>Ook voor dakramen</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        </div>
-        <button class="meer" type="button"><span class="sr">Meer over raamdecoratie</span></button>
-      </article>
-      <article class="kaart" data-dienst="karpetten">
-        <div class="kaart-foto"><img src="img/2b58b300f53b.jpg" alt="Karpet met patroon onder een salontafel" loading="lazy"></div>
-        <div class="kaart-body">
-          <h3>Karpetten</h3>
-          <p>Van standaard karpetten tot vloerkleden op maat, modern of klassiek. En schoonloopmatten op maat.</p>
-          <div class="prijs"><strong>Ook op maat</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        </div>
-        <button class="meer" type="button"><span class="sr">Meer over karpetten</span></button>
-      </article>
-      <article class="kaart" data-dienst="zonwering">
-        <div class="kaart-foto"><img src="img/5fe06bc59172.jpg" alt="Terras met een uitgerold zonnescherm" loading="lazy"></div>
-        <div class="kaart-body">
-          <h3>Zonwering &amp; horren</h3>
-          <p>Terrasschermen, screens, rolluiken en markiezen, en insectenwering op maat. Wij meten in en monteren.</p>
-          <div class="prijs"><strong>Binnen en buiten</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        </div>
-        <button class="meer" type="button"><span class="sr">Meer over zonwering en insectenwering</span></button>
-      </article>
-    </div>
-    <a class="verder" href="aanbod/">Bekijk het hele aanbod <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </div>
-</section>
-
-<section class="alt" id="werk">
-  <div class="wrap">
-    <div class="kop">
-      <h2>Uit de praktijk</h2>
-      <p>Foto's die klanten zelf bij hun review op Google zetten.</p>
-    </div>
-    <div class="galerij swipe">
-      <figure><img src="img/c78db793fa05.jpg" alt="Lichte PVC-vloer in een lange gang" loading="lazy"><figcaption>PVC-vloer in de gang</figcaption></figure>
-      <figure><img src="img/c35ec189e87e.jpg" alt="Draaitrap gestoffeerd met beige tapijt, van bovenaf" loading="lazy"><figcaption>Trap gerenoveerd met tapijt</figcaption></figure>
-      <figure><img src="img/3cd4f62077c7.jpg" alt="Visgraatvloer in een woonkamer tijdens het leggen" loading="lazy"><figcaption>Visgraatvloer tijdens het leggen</figcaption></figure>
-      <figure><img src="img/b30d55011449.jpg" alt="Traptreden strak bekleed met tapijt" loading="lazy"><figcaption>Strak afgewerkte traptreden</figcaption></figure>
+        <div class="kaart-body"><h3>Gordijnen &amp; vitrage</h3><p>Op maat, met de plooi die u mooi vindt. Inclusief rails of roedes.</p><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="kaart" href="trappen-traplopers/">
+        <div class="kaart-foto"><img src="img/f90b093f8782.jpg" alt="Draaitrap met bruin tapijt en lichte bies" loading="lazy"></div>
+        <div class="kaart-body"><h3>Trappen &amp; traplopers</h3><p>Uw trap stofferen met tapijt of vinyl, of een mooie traploper.</p><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="kaart" href="raamdecoratie/">
+        <div class="kaart-foto"><img src="img/dc7418162814.jpg" alt="Woonkamer met verticale lamellen" loading="lazy"></div>
+        <div class="kaart-body"><h3>Raamdecoratie</h3><p>Rolgordijnen, plissés, jaloezieën, vouw- en paneelgordijnen.</p><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="kaart" href="zonwering-horren/">
+        <div class="kaart-foto"><img src="img/5fe06bc59172.jpg" alt="Terras met uitgerold zonnescherm" loading="lazy"></div>
+        <div class="kaart-body"><h3>Zonwering &amp; horren</h3><p>Terrasschermen, screens, rolluiken, markiezen en horren op maat.</p><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
     </div>
   </div>
 </section>
 
-<section id="reviews">
+<section class="alt" id="reviews">
   <div class="wrap">
     <div class="kop">
       <h2>Wat klanten zeggen</h2>
@@ -435,34 +396,39 @@ footer a:hover{color:var(--merk)}
       <div class="review"><p>"Walter heeft enkele weken geleden voor ons onze trap gerenoveerd en dit is het eindresultaat. Wij zijn er super blij mee en kunnen Walter zeker aanraden! Erg professioneel!"</p><b>Randy Schoonen</b><span>Google</span></div>
       <div class="review"><p>"Walter Heeren heeft bij ons een pvc-vloer gelegd en wat een fantastisch resultaat! Alles tot in de puntjes verzorgd, duidelijke afspraken en supernetjes gewerkt. Echt vakwerk."</p><b>J. S.</b><span>Google</span></div>
     </div>
+    <div class="review-actie">
+      <div><h3>Bent u klant bij ons geweest?</h3><p>Laat even een reviewtje achter. Daar helpt u ons enorm mee.</p></div>
+      <div class="knoppen">
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJHR7vshwZxEcRvOzDeq9wsFc" target="_blank" rel="noopener">Review achterlaten</a>
+        <a class="btn btn--lijn" href="https://www.google.com/maps/search/?api=1&amp;query=Heeren+Stofferingen+Walter+Florijnstraat+6D+Etten-Leur&amp;query_place_id=ChIJHR7vshwZxEcRvOzDeq9wsFc" target="_blank" rel="noopener">Alle reviews bekijken</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="alt" id="werkwijze">
+<section id="werkwijze">
   <div class="wrap">
     <div class="kop">
       <h2>Zo werkt het</h2>
-      <p>Bij ons weet u altijd direct waar u aan toe bent.</p>
     </div>
     <div class="stappen">
-      <div class="stap"><h3>Advies in de showroom</h3><p>Maak een afspraak en bekijk de stalen, plooien en materialen in onze showroom in Etten-Leur. Interieuradvies is gratis.</p></div>
-      <div class="stap"><h3>Gratis inmeten</h3><p>We meten alles bij u thuis op. Daarna krijgt u een vrijblijvende prijsopgave.</p></div>
-      <div class="stap"><h3>Leggen en monteren</h3><p>Wij verzorgen het totaalplaatje: van het leggen en monteren tot en met de plintafwerking.</p></div>
+      <div class="stap"><h3>Afspraak maken</h3><p>App, mail of bel ons. U bent op afspraak welkom in onze showroom in Etten-Leur.</p></div>
+      <div class="stap"><h3>Gratis inmeten</h3><p>We meten alles bij u thuis op. U krijgt een vrijblijvende prijsopgave.</p></div>
+      <div class="stap"><h3>Leggen en monteren</h3><p>Wij verzorgen het hele plaatje, tot en met de plintafwerking.</p></div>
     </div>
   </div>
 </section>
 
-<section id="over">
+<section class="alt" id="over">
   <div class="wrap duo">
     <div>
       <h2>Over Walter Heeren Stofferingen</h2>
       <p class="citaat">"Onze huisregels zijn klantvriendelijkheid, redelijke prijzen en snelle service."</p>
-      <p>Sinds 1997 helpen wij mensen met de inrichting van hun woning. We begonnen met een showroom aan de Korenbloemstraat in Sint Willebrord. Sinds september 2022 zitten we aan de Florijnstraat in Etten-Leur.</p>
-      <p>We werken met vakkundige, meedenkende mensen en geven altijd eerlijk advies. Door de samenwerking met meerdere leveranciers is de keuze groot, in alle prijsklassen.</p>
+      <p>Sinds 1997 helpen wij mensen met de inrichting van hun woning. Eerst vanuit Sint Willebrord, sinds 2022 vanuit onze showroom in Etten-Leur. U krijgt altijd eerlijk advies.</p>
     </div>
     <div>
       <div class="feiten">
-        <div class="feit"><b>Sinds 1997</b><span>eerst in Sint Willebrord, nu in Etten-Leur</span></div>
+        <div class="feit"><b>Sinds 1997</b><span>jarenlange ervaring in het vak</span></div>
         <div class="feit"><b>Gratis meten</b><span>en een vrijblijvende prijsopgave</span></div>
         <div class="feit"><b>Alles in huis</b><span>advies, leggen, montage en afwerking</span></div>
         <div class="feit"><b>4,8 op Google</b><span>uit 25 reviews</span></div>
@@ -471,37 +437,46 @@ footer a:hover{color:var(--merk)}
     </div>
   </div>
 </section>
+
+<section id="werkgebied">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Uw stoffeerder in Etten-Leur en omgeving</h2>
+      <p>Wij werken tot ongeveer 40 kilometer rond Etten-Leur. Staat uw plaats er niet bij? Stuur gerust een berichtje.</p>
+    </div>
+    <ul class="plaatsen"><li>Etten-Leur</li><li>Sint Willebrord</li><li>Prinsenbeek</li><li>Hoeven</li><li>Rucphen</li><li>Breda</li><li>Zevenbergen</li><li>Oudenbosch</li><li>Zundert</li><li>Roosendaal</li><li>Oosterhout</li><li>Bergen op Zoom</li><li>Tilburg</li></ul>
+  </div>
+</section>
 <!-- /inhoud -->
 
 <section class="alt" id="contact">
   <div class="wrap">
     <div class="kop">
       <h2>Afspraak maken</h2>
-      <p>Onze showroom is open op afspraak. Laat weten wat u zoekt, dan plannen we een moment in de showroom of komen we bij u meten.</p>
+      <p>Onze showroom is open op afspraak. Eén berichtje is genoeg.</p>
     </div>
     <div class="contact">
       <div class="kaart-merk">
-        <h3>Liever even bellen of appen?</h3>
-        <p>Bel of stuur een WhatsApp, dan bespreken we samen wat u zoekt.</p>
+        <h3>Liever direct contact?</h3>
+        <p>Bel, app of mail ons, dan bespreken we samen wat u zoekt.</p>
         <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+31651151839">06 51 15 18 39</a><br><a href="tel:+31653187962">06 53 18 79 62</a></span></div>
         <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@walterheerenstofferingen.nl">info@walterheeren&shy;stofferingen.nl</a></div>
         <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Florijnstraat+6D+Etten-Leur" target="_blank" rel="noopener">Florijnstraat 6D<br>4879 AH Etten-Leur</a></div>
-        <div class="knoppen"><a class="btn btn--licht" href="tel:+31651151839">Bel direct</a><a class="btn btn--rand" href="https://wa.me/31651151839" target="_blank" rel="noopener">WhatsApp</a></div>
+        <div class="knoppen"><a class="btn btn--licht" href="tel:+31651151839">Bel direct</a><a class="btn btn--rand" href="https://wa.me/31651151839?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken." target="_blank" rel="noopener">WhatsApp</a></div>
       </div>
       <form class="formulier" id="aanvraag">
         <h3>Vraag een afspraak aan</h3>
-        <p>We nemen zo snel mogelijk contact met u op.</p>
+        <p>Vul dit kort in en kies hoe u het wilt versturen.</p>
         <div class="velden">
           <div class="twee">
             <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
-            <div class="veld"><label for="f-tel">Telefoon</label><input id="f-tel" name="telefoon" type="tel" autocomplete="tel" required></div>
+            <div class="veld"><label for="f-plaats">Woonplaats</label><input id="f-plaats" name="plaats" autocomplete="address-level2" required></div>
           </div>
-          <div class="veld"><label for="f-mail">E-mailadres</label><input id="f-mail" name="email" type="email" autocomplete="email"></div>
           <div class="veld"><label for="f-over">Waar gaat het om?</label>
-            <select id="f-over" name="onderwerp"><option>Vloeren</option><option>Trap of traploper</option><option>Gordijnen of vitrage</option><option>Raamdecoratie</option><option>Karpet</option><option>Zonwering of insectenwering</option><option>Iets anders</option></select>
+            <select id="f-over" name="onderwerp"><option>PVC vloer</option><option>Laminaat, tapijt of vinyl</option><option>Trap of traploper</option><option>Gordijnen of vitrage</option><option>Raamdecoratie</option><option>Zonwering of horren</option><option>Iets anders</option></select>
           </div>
-          <div class="veld"><label for="f-bericht">Bericht</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld: welke ruimte, ongeveer hoeveel m², of wanneer u in de showroom wilt komen kijken."></textarea></div>
-          <button class="btn" type="submit">Afspraak maken</button>
+          <div class="veld"><label for="f-bericht">Bericht (mag leeg blijven)</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld: welke ruimte of wanneer u wilt langskomen."></textarea></div>
+          <div class="twee-knoppen"><button class="btn" type="submit" value="whatsapp">Via WhatsApp</button><button class="btn btn--lijn" type="submit" value="mail">Via e-mail</button></div>
         </div>
       </form>
     </div>
@@ -514,14 +489,16 @@ footer a:hover{color:var(--merk)}
     <div class="f-grid">
       <div>
         <img class="f-logo" src="img/71f12e800cab.png" alt="Walter Heeren Stofferingen">
-        <p>Vloeren, trappen, gordijnen, raamdecoratie en zonwering. Showroom in Etten-Leur, op afspraak. Sinds 1997.</p>
+        <p>Vloeren, trappen, gordijnen, raamdecoratie en zonwering. Showroom in Etten-Leur, op afspraak. Werkzaam tot ca. 40 km rond Etten-Leur. Sinds 1997.</p>
       </div>
       <div class="f-links">
-        <h4>Menu</h4>
-        <a href="aanbod/">Aanbod</a>
-        <a href="./#werk">Ons werk</a>
-        <a href="./#over">Over ons</a>
-        <a href="#contact">Afspraak maken</a>
+        <h4>Aanbod</h4>
+        <a href="pvc-vloeren/">PVC vloeren</a>
+        <a href="vloeren/">Laminaat, tapijt &amp; vinyl</a>
+        <a href="trappen-traplopers/">Trappen &amp; traplopers</a>
+        <a href="gordijnen-vitrage/">Gordijnen &amp; vitrage</a>
+        <a href="raamdecoratie/">Raamdecoratie</a>
+        <a href="zonwering-horren/">Zonwering &amp; horren</a>
       </div>
       <div class="f-links">
         <h4>Contact</h4>
@@ -529,33 +506,12 @@ footer a:hover{color:var(--merk)}
         <a href="tel:+31653187962">06 53 18 79 62</a>
         <a href="mailto:info@walterheerenstofferingen.nl">E-mail</a>
         <span>Florijnstraat 6D, Etten-Leur</span>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJHR7vshwZxEcRvOzDeq9wsFc" target="_blank" rel="noopener">Review achterlaten</a>
       </div>
     </div>
     <div class="f-onder"><span>© Walter Heeren Stofferingen · KvK 50447912</span><span>Voorbeeldontwerp</span></div>
   </div>
 </footer>
-
-<dialog class="popup" id="popup" aria-labelledby="popTitel">
-  <button class="pop-dicht" type="button" aria-label="Sluiten" data-dicht><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <div class="pop-grid">
-    <img class="pop-foto" id="popFoto" src="" alt="">
-    <div class="pop-rechts">
-      <div class="pop-scroll">
-        <div class="pop-body">
-          <h3 id="popTitel"></h3>
-          <p class="pop-sub" id="popSub"></p>
-          <div id="popTekst"></div>
-          <h4 id="popKop"></h4>
-          <ul class="pop-lijst" id="popLijst"></ul>
-          <p class="pop-noot" id="popNoot"></p>
-        </div>
-      </div>
-      <div class="pop-voet">
-        <a class="btn" href="#contact" data-dicht>Afspraak maken <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </div>
-</dialog>
 
 <script>
   const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
@@ -577,79 +533,17 @@ footer a:hover{color:var(--merk)}
     zet();
   });
 
-  // Teksten komen van walterheerenstofferingen.nl (Producten en onderliggende pagina's)
-  const DIENST = {
-    vloeren: {
-      titel: 'Vloeren', sub: 'PVC, laminaat, tapijt en vinyl',
-      tekst: ['Bij ons vindt u een groot vloerenassortiment. Samen met onze medewerkers vindt u altijd de juiste ondergrond.',
-              'Bij een PVC-vloer kiezen we voor een speciale aanpak: eerst beoordelen we de vloer, dan egaliseren we, en pas daarna komt de PVC. Zo krijgt u een vlakker geheel.'],
-      kop: 'Mogelijkheden', lijst: ['PVC-vloeren, o.a. Coretec, MFlor, Tarkett en Expona', 'Laminaat van meerdere leveranciers', 'Tapijt: warm, zacht en geluiddempend', 'Vinyl in veel kleuren en dessins', 'Schoon- en droogloopmatten op maat'],
-      noot: 'Bekijk de vloeren in onze showroom, op afspraak.'
-    },
-    trappen: {
-      titel: 'Trappen & traplopers', sub: 'Stofferen en renoveren',
-      tekst: ['Een trap stofferen doet u niet zomaar even. U wilt iets moois, iets dat warmte uitstraalt of iets dat praktisch is.',
-              'Wij zijn gespecialiseerd in het stofferen van trappen: met tapijt of vinyl, of met een traploper en bijpassende roedes. Heeft u zelf al een idee? Leg het gerust aan ons voor.'],
-      kop: 'Mogelijkheden', lijst: ['Trap stofferen met tapijt', 'Trap bekleden met vinyl', 'Traplopers, ook van een tapijt naar keuze', 'Roedes en andere accessoires'],
-      noot: 'In de showroom laten we u de materialen graag zien.'
-    },
-    gordijnen: {
-      titel: 'Gordijnen & vitrage', sub: 'Op maat gemaakt, met alle plooien',
-      tekst: ['Gordijnen en vitrages geven warmte en sfeer. We zijn gespecialiseerd in het plooien van gordijnen: van vlinderplooi en tripleplooi tot waveplooi en zeilringen.',
-              'In de showroom ziet u meteen hoe de verschillende plooien eruitzien, en helpen we u bij de keuze.'],
-      kop: 'Mogelijkheden', lijst: ['Overgordijnen en inbetweens', 'Verduisteringsgordijnen', 'Vitrage', 'Aluminium rails, tot 7 meter uit één stuk', 'Roedes op maat in veel kleuren en materialen'],
-      noot: 'Ook een bedsprei of tafellaken is vrijwel altijd mogelijk.'
-    },
-    raamdecoratie: {
-      titel: 'Raamdecoratie', sub: 'Zelf bepalen hoeveel licht u binnenlaat',
-      tekst: ['Door de samenwerking met gerenommeerde merken is de keuze in raamdecoratie heel ruim.',
-              'Ook voor schuine dakramen zijn er tegenwoordig veel oplossingen, zoals een jaloezie, rolgordijn of plissé die netjes op het raam wordt verwerkt.'],
-      kop: 'Mogelijkheden', lijst: ['Rolgordijnen', 'Plissé- en duettegordijnen', 'Horizontale en verticale jaloezieën, ook van hout', 'Vouwgordijnen', 'Paneelgordijnen voor een schuifpui', 'Dakraamproducten'],
-      noot: 'Wij meten in en monteren het voor u.'
-    },
-    karpetten: {
-      titel: 'Karpetten', sub: 'Standaard of op maat',
-      tekst: ['Voor een stijlvol vloerkleed of karpet bent u bij ons aan het juiste adres. Van standaard karpetten tot vloerkleden op maat: van modern tot klassiek.',
-              'Ook een schoonloopmat maken we op maat, in diverse kleuren. Zo blijft uw vloer langer mooi.'],
-      kop: 'Mogelijkheden', lijst: ['Standaard karpetten', 'Vloerkleden op maat', 'Schoon- en droogloopmatten op maat'],
-      noot: 'Bekijk de mogelijkheden in onze showroom.'
-    },
-    zonwering: {
-      titel: 'Zonwering & horren', sub: 'Inmeten en monteren door ons',
-      tekst: ['Op het gebied van buitenzonwering is bij ons alles mogelijk, met heel veel kleurmogelijkheden. Onze medewerkers meten in en monteren de zonwering voor u.',
-              'Ook insectenwering is helemaal op maat en in kleur te krijgen, van rolhordeur tot inzetraam.'],
-      kop: 'Mogelijkheden', lijst: ['Terrasschermen', 'Screens', 'Rolluiken', 'Markiezen', 'Insectenwering: rolhordeuren en inzetramen'],
-      noot: 'Vraag gerust naar de mogelijkheden voor uw woning.'
-    }
-  };
-  const pop = document.getElementById('popup');
-  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  function openDienst(kaart) {
-    const d = DIENST[kaart.dataset.dienst], img = kaart.querySelector('img');
-    document.getElementById('popFoto').src = img.src;
-    document.getElementById('popFoto').alt = img.alt;
-    document.getElementById('popTitel').textContent = d.titel;
-    document.getElementById('popSub').textContent = d.sub;
-    document.getElementById('popTekst').innerHTML = d.tekst.map(t => `<p>${esc(t)}</p>`).join('');
-    document.getElementById('popKop').textContent = d.kop;
-    document.getElementById('popLijst').innerHTML = d.lijst.map(t => `<li>${esc(t)}</li>`).join('');
-    document.getElementById('popNoot').textContent = d.noot;
-    pop.querySelector('.pop-scroll').scrollTop = 0;
-    pop.querySelector('.pop-grid').scrollTop = 0;
-    pop.showModal();
-    document.body.classList.add('lock');
-  }
-  document.querySelectorAll('.kaart[data-dienst]').forEach(k => k.addEventListener('click', () => openDienst(k)));
-  pop.addEventListener('close', () => document.body.classList.remove('lock'));
-  pop.addEventListener('click', e => { if (e.target === pop) pop.close(); });
-  pop.querySelectorAll('[data-dicht]').forEach(b => b.addEventListener('click', () => pop.close()));
+  // Onderwerp alvast kiezen op de subpagina
+  const kop = document.querySelector('[data-onderwerp]');
+  if (kop && kop.dataset.onderwerp) document.getElementById('f-over').value = kop.dataset.onderwerp;
 
-  // Formulier: opent een e-mail met de ingevulde gegevens
+  // Formulier: zet de aanvraag klaar in WhatsApp of in een e-mail
   document.getElementById('aanvraag').addEventListener('submit', e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(e.target));
-    const body = `Naam: ${d.naam}\nTelefoon: ${d.telefoon}\nE-mail: ${d.email}\nOnderwerp: ${d.onderwerp}\n\n${d.bericht}`;
-    location.href = 'mailto:info@walterheerenstofferingen.nl?subject=' + encodeURIComponent('Afspraak aanvragen - ' + d.naam) + '&body=' + encodeURIComponent(body);
+    const tekst = `Hallo, ik wil graag een afspraak maken.\nNaam: ${d.naam}\nWoonplaats: ${d.plaats}\nOnderwerp: ${d.onderwerp}` + (d.bericht ? `\n\n${d.bericht}` : '');
+    if (e.submitter && e.submitter.value === 'mail') location.href = 'mailto:info@walterheerenstofferingen.nl?subject=' + encodeURIComponent('Afspraak aanvragen - ' + d.naam) + '&body=' + encodeURIComponent(tekst);
+    else window.open('https://wa.me/31651151839?text=' + encodeURIComponent(tekst), '_blank', 'noopener');
   });
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
