@@ -390,6 +390,13 @@ body:has(#werkgebied-home) .cta-blok{background:#fff;padding-top:48px}
 @media(max-width:959px){.direct{padding:0 4px}}
 .reviews.vol{margin-top:0}
 .reviews.vol+.review-actie{margin-top:24px}
+
+/* ===== versie 7 ===== */
+body:not(:has(.paginakop)) .cta-blok{display:none}
+.cta-blok{padding:34px 0}
+.strook{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.strook p{font-family:'Lora',Georgia,serif;font-weight:700;font-size:21px;line-height:1.3;max-width:560px}
+@media(max-width:719px){.strook{display:block}.strook p{font-size:19px;margin-bottom:14px}.strook .btn{width:100%}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Walter Heeren Stofferingen", "url": "https://www.walterheerenstofferingen.nl/", "telephone": "+31651151839", "email": "info@walterheerenstofferingen.nl", "foundingDate": "1997", "address": {"@type": "PostalAddress", "streetAddress": "Florijnstraat 6D", "postalCode": "4879 AH", "addressLocality": "Etten-Leur", "addressCountry": "NL"}, "areaServed": ["Etten-Leur", "Breda", "Prinsenbeek", "Teteringen", "Bavel", "Ulvenhout", "Zevenbergen", "Zevenbergschen Hoek", "Klundert", "Willemstad", "Fijnaart", "Standdaarbuiten", "Noordhoek", "Langeweg", "Moerdijk", "Heijningen", "Oudenbosch", "Hoeven", "Oud Gastel", "Bosschenhoofd", "Stampersgat", "Rucphen", "Sint Willebrord", "Sprundel", "Zegge", "Schijf", "Zundert", "Rijsbergen", "Klein Zundert", "Wernhout", "Achtmaal", "Roosendaal", "Wouw", "Nispen", "Heerle", "Wouwse Plantage", "Bergen op Zoom", "Halsteren", "Lepelstraat", "Hoogerheide", "Steenbergen", "Dinteloord", "Kruisland", "Nieuw-Vossemeer", "Made", "Terheijden", "Wagenberg", "Hooge Zwaluwe", "Lage Zwaluwe", "Drimmelen", "Geertruidenberg", "Raamsdonksveer", "Oosterhout", "Dorst", "Den Hout", "Oosteind", "Dongen", "Chaam", "Alphen", "Galder", "Rijen", "Gilze", "Tilburg", "Waalwijk", "Dordrecht"]}</script>
 </head>
@@ -471,33 +478,11 @@ body:has(#werkgebied-home) .cta-blok{background:#fff;padding-top:48px}
 </section>
 <!-- /inhoud -->
 
-<section class="alt cta-blok" id="contact">
+<section class="alt cta-blok">
   <div class="wrap">
-    <div class="kop"><h2>Afspraak maken</h2><p>Onze showroom is open op afspraak. Eén berichtje is genoeg.</p></div>
-    <div class="contact">
-      <form class="formulier" id="aanvraag">
-        <h3>Stuur een bericht</h3>
-        <p>Vul dit kort in en kies hoe u het wilt versturen.</p>
-        <div class="velden">
-          <div class="twee">
-            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
-            <div class="veld"><label for="f-plaats">Woonplaats</label><input id="f-plaats" name="plaats" autocomplete="address-level2" required></div>
-          </div>
-          <div class="veld"><label for="f-over">Waar gaat het om?</label>
-            <select id="f-over" name="onderwerp"><option>PVC vloer</option><option>Laminaat, tapijt of vinyl</option><option>Trap of traploper</option><option>Gordijnen of vitrage</option><option>Raamdecoratie</option><option>Zonwering of horren</option><option>Iets anders</option></select>
-          </div>
-          <div class="veld"><label for="f-bericht">Bericht (mag leeg blijven)</label><textarea id="f-bericht" name="bericht" placeholder="Bijvoorbeeld: welke ruimte of wanneer u wilt langskomen."></textarea></div>
-          <div class="twee-knoppen"><button class="btn" type="submit" value="whatsapp">Via WhatsApp</button><button class="btn btn--lijn" type="submit" value="mail">Via e-mail</button></div>
-        </div>
-      </form>
-      <div class="direct">
-        <h3>Liever direct contact?</h3>
-        <p>Bel of app ons, dan bespreken we samen wat u zoekt.</p>
-        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+31651151839">06 51 15 18 39</a><br><a href="tel:+31653187962">06 53 18 79 62</a></span></div>
-        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg><a href="https://wa.me/31651151839?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken." target="_blank" rel="noopener">App ons via WhatsApp</a></div>
-        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@walterheerenstofferingen.nl">info@walterheeren&shy;stofferingen.nl</a></div>
-        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Florijnstraat+6D+Etten-Leur" target="_blank" rel="noopener">Florijnstraat 6D<br>4879 AH Etten-Leur</a></div>
-      </div>
+    <div class="strook">
+      <p>Interesse? Kom langs in onze showroom of stuur ons een berichtje.</p>
+      <a class="btn" href="../afspraak-maken/">Afspraak maken</a>
     </div>
   </div>
 </section>
