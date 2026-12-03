@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups/niwaki-tuinbonsai-hoeven/onze-niwaki/">
+<meta property="og:title" content="Onze niwaki: soorten en voorraad | Niwaki G.C. Hoeven">
+<meta property="og:description" content="Japanse witte den, grove den, bergden, venijnboom, Japanse lork en beuk als tuinbonsai. Soorten, verzorging en een selectie uit de voorraad van onze kwekerij in Hoeven.">
+<meta property="og:image" content="https://webjelle.github.io/mockups/niwaki-tuinbonsai-hoeven/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups/niwaki-tuinbonsai-hoeven/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onze niwaki: soorten en voorraad | Niwaki G.C. Hoeven</title>
+<meta name="description" content="Japanse witte den, grove den, bergden, venijnboom, Japanse lork en beuk als tuinbonsai. Soorten, verzorging en een selectie uit de voorraad van onze kwekerij in Hoeven.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f4f4f2;
+  --merk:#cd1719;       /* rood uit het logo */
+  --merk-donker:#a91214;
+  --tekst:#161616;      /* zwart uit het logo */
+  --zacht:#55565a;
+  --lijn:#e5e5e2;
+  --donker:#1a1c1a;     /* donkere tint voor header en banner */
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--tekst);font-family:'Montserrat',system-ui,sans-serif;font-weight:700;line-height:1.18;letter-spacing:-.01em}
+h2{font-size:28px}
+@media(min-width:960px){h2{font-size:36px}}
+h3{font-size:20px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px/1 'Inter',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--tekst)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--tekst)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--tekst);border-color:#fff}
+.btn--lijn{background:#fff;color:var(--tekst);border-color:var(--lijn)}
+.btn--lijn:hover{background:var(--grijs);border-color:var(--tekst);color:var(--tekst)}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header: donker, want het logo is wit */
+.nav{position:sticky;top:0;z-index:50;background:var(--donker)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo img{height:38px;width:auto}
+.menu{display:none;list-style:none;gap:30px;align-items:center}
+.menu a{text-decoration:none;font-size:16px;font-weight:600;color:#fff}
+.menu a:hover{color:#ffb3b4}
+.menu a[aria-current]{box-shadow:inset 0 -2px 0 var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:4px}
+.nav .btn{padding:10px 15px;font-size:15px}
+.nav .btn .lang{display:none}
+.hamburger{width:40px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:#fff;border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid rgba(255,255,255,.12);background:var(--donker)}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:600;color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.mobiel-menu a[aria-current]{color:#ffb3b4}
+@media(max-width:370px){.logo img{height:33px}}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:46px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+  .nav .btn .kort{display:none}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,620px);color:#fff;overflow:hidden;background:var(--donker)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,28,26,.88) 0%,rgba(26,28,26,.62) 42%,rgba(26,28,26,0) 75%)}
+.hero .wrap{position:relative;z-index:1}
+.hero>.mob-img{display:none}
+@media(max-width:719px){.hero>.d-img{display:none}.hero>.mob-img{display:block}}
+.hero-tekst{max-width:560px}
+.hero h1{color:#fff;font-size:50px;margin-bottom:16px}
+.hero p{font-size:19px;margin-bottom:26px;color:#eef0ec}
+.hero-feiten{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:15px;color:#e2e5df;list-style:none}
+.hero-feiten li::before{content:"✓";color:#ff6b6d;font-weight:700;margin-right:7px}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:var(--donker)}
+  .hero>img{height:80%;object-position:50% 30%;filter:brightness(1.05) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(26,28,26,0) 0%,rgba(26,28,26,0) 40%,rgba(26,28,26,.72) 62%,#1a1c1a 80%)}
+  .hero .wrap{padding-top:76vw;padding-bottom:28px}
+  .hero h1{font-size:28px;margin-bottom:8px}
+  .hero p{font-size:16px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 18px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-feiten,.d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:#d3d3cf;transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* soorten: 3 per rij, mobiel 2 per rij */
+.diensten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:900px){.diensten{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.kaart{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--lijn);box-shadow:0 10px 30px rgba(22,22,22,.05);text-decoration:none;color:var(--tekst);transition:transform .25s,box-shadow .25s;cursor:pointer;text-align:left;font:inherit;padding:0}
+.kaart:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(22,22,22,.11)}
+.kaart-foto{aspect-ratio:4/3;overflow:hidden;background:var(--grijs);width:100%}
+.kaart-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform .6s}
+.kaart:hover .kaart-foto img{transform:scale(1.04)}
+.kaart-body{padding:16px 20px 18px;display:flex;flex-direction:column;flex:1;width:100%}
+.kaart-body h3{font-size:21px;margin-bottom:0}
+.latijn{font-size:14.5px;font-style:italic;color:var(--zacht)}
+.prijs{font-size:15px;font-weight:600;color:var(--merk)}
+.kaart-body p{font-size:15.5px;flex:1;color:var(--zacht);line-height:1.55;margin-top:6px}
+.lees{margin-top:10px;font-size:15px;font-weight:700;color:var(--tekst);display:inline-flex;align-items:center;gap:6px}
+.lees svg{width:16px;height:16px;color:var(--merk)}
+@media(min-width:720px){.m-only{display:none}}
+@media(max-width:719px){
+  .kaart-foto{aspect-ratio:1/1}
+  .kaart-body{padding:10px 12px 12px}
+  .kaart-body h3{font-size:16.5px;line-height:1.2}
+  .latijn{font-size:13px}
+  .kaart-body p{display:none}
+  .lees{font-size:13.5px;margin-top:4px}
+}
+
+/* zo werkt het */
+.stappen{display:grid;gap:14px;counter-reset:stap}
+@media(min-width:860px){.stappen{grid-template-columns:repeat(3,1fr);gap:20px}}
+.stap{background:#fff;border-radius:var(--r);padding:22px 22px 20px;border:1px solid var(--lijn)}
+.alt .stap{border-color:#fff}
+.stap::before{counter-increment:stap;content:counter(stap);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--merk);color:#fff;font:700 17px/1 'Inter',sans-serif;margin-bottom:12px}
+.stap h3{font-size:20px;margin-bottom:6px}
+.stap p{font-size:15.5px;color:var(--zacht);line-height:1.55}
+@media(max-width:719px){.stap{display:grid;grid-template-columns:38px 1fr;gap:0 14px;padding:18px}.stap::before{grid-row:span 2;margin:0}}
+.onder-stappen{margin-top:24px}
+
+/* tuinfoto's */
+.tuinen{display:grid;gap:16px}
+@media(min-width:720px){.tuinen{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.tuinen figure{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--lijn)}
+.tuinen img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tuinen figcaption{padding:12px 16px 14px;font-size:15px;color:var(--zacht)}
+
+/* tekst + foto */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}.duo.om>:first-child{order:2}}
+.duo>img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.duo h2{margin-bottom:12px}
+.duo p+p{margin-top:12px}
+.citaat{margin:18px 0;padding-left:18px;border-left:4px solid var(--merk);font-family:'Montserrat',sans-serif;font-size:21px;font-weight:700;line-height:1.35}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.alt .feit{background:#fff}
+.feit b{display:block;font-family:'Montserrat',sans-serif;font-weight:700;color:var(--merk);font-size:18px;line-height:1.25;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+.vinkjes{list-style:none;display:grid;gap:8px;margin:16px 0 22px}
+.vinkjes li{position:relative;padding-left:24px}
+.vinkjes li::before{content:"";position:absolute;left:3px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--merk)}
+
+/* doorklikken */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:700;font-size:16.5px;color:var(--tekst);text-decoration:none;border-bottom:2px solid var(--merk);padding-bottom:3px}
+.verder:hover{color:var(--merk)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+
+/* popup */
+.popup{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,20,18,.6)}
+.popup.open{display:flex}
+.popup-doos{background:#fff;border-radius:18px;max-width:880px;width:100%;max-height:90vh;overflow:auto;display:grid;position:relative}
+@media(min-width:720px){.popup-doos{grid-template-columns:1fr 1.15fr}}
+.popup-doos>img{width:100%;height:100%;min-height:260px;object-fit:cover}
+.popup-info{padding:26px 26px 24px;display:flex;flex-direction:column}
+.popup-info h3{font-size:27px;margin-bottom:2px}
+.popup-info .latijn{margin-bottom:10px}
+.popup-info>p{color:var(--zacht);font-size:15.5px;margin-bottom:12px}
+.lijst{list-style:none;border-top:1px solid var(--lijn);margin-bottom:20px}
+.lijst li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--lijn);font-size:15px}
+.lijst li b{text-align:right;color:var(--tekst);font-weight:600}
+.sluit{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:24px;line-height:1;cursor:pointer;z-index:2}
+@media(max-width:719px){
+  .popup{align-items:flex-end;padding:0}
+  .popup-doos{border-radius:18px 18px 0 0;max-height:88vh}
+  .popup-doos>img{min-height:0;height:200px;object-position:50% 35%}
+  .popup-info{padding:20px 20px 0}
+  .popup-info h3{font-size:24px}
+  .popup-info .knoppen{position:sticky;bottom:0;background:#fff;padding:12px 0 16px;margin-top:auto}
+  .popup-info .btn{width:100%}
+}
+
+/* paginakop (subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:var(--donker)}
+.paginakop>img{position:absolute;inset:0;width:100%;object-fit:cover}
+.paginakop .wrap{position:relative;z-index:1}
+.paginakop h1{font-size:44px;margin-bottom:12px}
+.paginakop p{font-size:18px;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{height:70%}
+  .paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,28,26,0) 0%,rgba(26,28,26,0) 34%,rgba(26,28,26,.75) 54%,#1a1c1a 70%)}
+  .paginakop .wrap{padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{color:#fff;font-size:28px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px;color:#eef0ec}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+@media(min-width:720px){
+  .paginakop{background:var(--grijs);color:var(--tekst)}
+  .paginakop>img{left:auto;right:max(20px,calc((100% - 1120px)/2));top:50%;transform:translateY(-50%);width:min(44%,500px);height:auto;aspect-ratio:3/2;border-radius:var(--r)}
+  .paginakop .wrap{min-height:420px;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+  .paginakop h1,.paginakop p,.paginakop .knoppen{max-width:min(48%,540px)}
+  .paginakop h1{font-size:40px}
+  .paginakop p{color:var(--zacht);font-size:17.5px}
+  .paginakop .btn--rand{color:var(--tekst);border-color:var(--lijn);background:#fff}
+}
+
+/* soortblokken (subpagina) */
+.soorten{display:grid;gap:16px}
+@media(min-width:860px){.soorten{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.soort{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:38% 1fr}
+.alt .soort{border-color:#fff}
+.soort img{width:100%;height:100%;min-height:220px;object-fit:cover}
+.soort>div{padding:18px 20px 18px}
+.soort h3{font-size:20px}
+.soort .latijn{display:block;margin-bottom:6px}
+.soort p{font-size:15px;color:var(--zacht);line-height:1.55}
+.soort .prijs{display:block;margin-top:8px}
+@media(max-width:719px){.soorten{gap:12px}.soort{grid-template-columns:36% 1fr}.soort img{min-height:100%}.soort>div{padding:12px 14px 14px}.soort h3{font-size:17px}.soort .latijn{font-size:13px;margin-bottom:4px}.soort p{font-size:14px;line-height:1.5}.soort .prijs{font-size:13.5px}}
+
+/* uitgelichte bomen */
+.producten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:900px){.producten{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.product{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.product img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.product div{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.product h3{font-size:18px;margin-bottom:4px}
+.product ul{list-style:none;font-size:14.5px;color:var(--zacht);line-height:1.5;flex:1;margin-bottom:6px}
+.product a{margin-top:8px;font-size:14.5px;font-weight:700;color:var(--merk);text-decoration:none}
+.product a:hover{text-decoration:underline}
+@media(max-width:719px){.producten .product:nth-child(3){grid-column:1/-1}.producten .product:nth-child(3) img{aspect-ratio:16/10}.product div{padding:10px 12px 12px}.product h3{font-size:16px}.product ul{font-size:13.5px}.product a{font-size:13.5px}}
+
+/* info (subpagina) */
+.info{display:grid;gap:14px}
+@media(min-width:860px){.info{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.info>div{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);padding:22px 22px 20px}
+.alt .info>div{border-color:#fff}
+.info h3{font-size:20px;margin-bottom:6px}
+.info p{font-size:15.5px;color:var(--zacht);line-height:1.6}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:25px;margin-bottom:6px}
+.kaart-merk>p{color:#ffe9e9;margin-bottom:16px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:7px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px}
+.regel a{text-decoration:none;font-weight:600}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.tijden{background:#fff;border:1px solid var(--lijn);border-radius:var(--r);padding:24px 24px 20px}
+.tijden h3{font-size:21px;margin-bottom:8px}
+.tijden ul{list-style:none}
+.tijden li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--lijn);font-size:15.5px}
+.tijden li:last-child{border-bottom:0}
+.tijden li span:last-child{font-weight:600;text-align:right}
+.tijden p{font-size:14.5px;color:var(--zacht);margin-top:10px}
+@media(max-width:719px){.kaart-merk .knoppen{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kaart-merk .btn{padding:13px 8px;font-size:15px}}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{display:inline-block;background:var(--donker);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.f-logo img{height:34px;width:auto}
+footer h4{font-family:'Inter',sans-serif;font-weight:700;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GardenStore","name":"Niwaki G.C. tuinbonsai","url":"http://niwaki-tuinbonsai.nl/","telephone":"+31655167456","email":"info@niwaki-tuinbonsai.nl","address":{"@type":"PostalAddress","streetAddress":"Bovenstraat 83","addressLocality":"Hoeven","addressCountry":"NL"}}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Niwaki G.C., naar de homepage"><img src="../img/e1240fa09ebd.png" alt="Niwaki G.C. Japanese Green Sculptures"></a>
+    <ul class="menu">
+      <li><a href="../onze-niwaki/" aria-current="page">Onze niwaki</a></li>
+      <li><a href="../#in-uw-tuin">In uw tuin</a></li>
+      <li><a href="../#gereedschap">Gereedschap</a></li>
+      <li><a href="../#kwekerij">Kwekerij</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span class="kort">Afspraak</span><span class="lang">Afspraak maken</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="../">Home</a>
+    <a href="../onze-niwaki/" aria-current="page">Onze niwaki</a>
+    <a href="../#in-uw-tuin">In uw tuin</a>
+    <a href="../#gereedschap">Gereedschap</a>
+    <a href="../#kwekerij">Kwekerij</a>
+    <a href="#contact">Afspraak maken</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="paginakop">
+  <img src="../img/f43e01747ca1.jpg" alt="Rijen niwaki op de kwekerij in Hoeven">
+  <div class="wrap">
+    <h1>Onze niwaki</h1>
+    <p>Bij ons vindt u alleen de soorten die het best geschikt zijn als tuinbonsai. Niet iedere boom staat online, dus een bezoek aan de kwekerij is aan te raden.</p>
+    <div class="knoppen">
+      <a class="btn" href="#contact">Afspraak maken</a>
+      <a class="btn btn--rand" href="#voorraad">Uit de voorraad</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kop">
+      <h2>Soorten</h2>
+      <p>Per soort de eigenschappen, de beste standplaats en het onderhoud.</p>
+    </div>
+    <div class="soorten">
+      <div class="soort"><img src="../img/3f2528a65a46.jpg" alt="Pinus parviflora" loading="lazy"><div><h3>Japanse witte den</h3><span class="latijn">Pinus parviflora</span><p>De keizer onder de tuinbonsai. Groen-blauwe naalden en een grijze bast. Houdt van een open, zonnige en winderige plaats, het liefst wat verhoogd. Winterhard tot -25 °C.</p><span class="prijs">Prijs op aanvraag</span></div></div>
+      <div class="soort"><img src="../img/19b5cafcefc8.jpg" alt="Taxus baccata" loading="lazy"><div><h3>Venijnboom</h3><span class="latijn">Taxus baccata</span><p>Zeer donkergroene naaldjes en een afbladderende bast met een mooi kleurenspel. Zon tot halfschaduw, goed gedraineerde grond. Winterhard tot -20 °C. Ook als Japanse venijnboom (Taxus cuspidata).</p><span class="prijs">Volle grond vanaf € 750,-</span></div></div>
+      <div class="soort"><img src="../img/774552d23f25.jpg" alt="Pinus sylvestris" loading="lazy"><div><h3>Grove den</h3><span class="latijn">Pinus sylvestris</span><p>Blauwgroene naalden en een bast die in grove stroken afschilfert. Kan goed tegen droogte en (zee)wind. Winterhard tot -40 °C.</p><span class="prijs">Vanaf € 295,-</span></div></div>
+      <div class="soort"><img src="../img/3a610b58decd.jpg" alt="Pinus mugo uncinata" loading="lazy"><div><h3>Bergden</h3><span class="latijn">Pinus mugo uncinata</span><p>Uit de Pyreneeën en de westelijke Alpen. Stevige donkergroene naalden, houdt van zon en wind. Winterhard tot onder -30 °C.</p><span class="prijs">Prijs op aanvraag</span></div></div>
+      <div class="soort"><img src="../img/49374d7dbf20.jpg" alt="Larix kaempferi" loading="lazy"><div><h3>Japanse lork</h3><span class="latijn">Larix kaempferi</span><p>Naaldverliezend, dus u beleeft alle seizoenen: frisgroen, blauwgroen en een botergele herfstkleur. Windbestendig, ook tegen zeewind.</p><span class="prijs">Volle grond, nov. tot half april</span></div></div>
+      <div class="soort"><img src="../img/bf844869a868.jpg" alt="Rode beuk als niwaki" loading="lazy"><div><h3>Beuk &amp; andere soorten</h3><span class="latijn">Fagus, Nothofagus, Camellia</span><p>Groene en rode beuk die door regelmatig knippen in de winter het bruine blad houden, schijnbeuk met klein glimmend blad en camellia met prachtige bloemen. Soms in kleine aantallen.</p><span class="prijs">Prijs op aanvraag</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="voorraad">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Uit de voorraad</h2>
+      <p>Een kleine selectie van de bomen die opgepot zijn, zodat ze het hele jaar leverbaar zijn. De voorraad wisselt: vraag gerust wat er nu staat.</p>
+    </div>
+    <div class="producten">
+      <div class="product"><img src="../img/39c7b1d6dc33.jpg" alt="Pinus parviflora nr. 1021" loading="lazy"><div><h3>Pinus parviflora nr. 1021</h3><ul><li>Hoogte 190 cm, breedte 250 cm</li><li>Leeftijd 25 jaar</li><li>Krom, laag en breed</li></ul><span class="prijs">Prijs op aanvraag</span><a href="https://wa.me/31655167456?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20Pinus%20parviflora%20nr.%201021." target="_blank" rel="noopener">Vraag ernaar<span class="d-only"> via WhatsApp</span></a></div></div>
+      <div class="product"><img src="../img/084bb7e240ac.jpg" alt="Taxus baccata nr. 1027" loading="lazy"><div><h3>Taxus baccata nr. 1027</h3><ul><li>Hoogte 170 cm, breedte 170 cm</li><li>Kluit 80 cm</li><li>Zeer mooie vorm en evenwichtig</li></ul><span class="prijs">Prijs op aanvraag</span><a href="https://wa.me/31655167456?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20Taxus%20baccata%20nr.%201027." target="_blank" rel="noopener">Vraag ernaar<span class="d-only"> via WhatsApp</span></a></div></div>
+      <div class="product"><img src="../img/0f53347a07eb.jpg" alt="Taxus baccata nr. 1028" loading="lazy"><div><h3>Taxus baccata nr. 1028</h3><ul><li>Hoogte 200 cm, breedte 160 cm</li><li>Kluit 80 cm</li><li>Schuin overhangend</li></ul><span class="prijs">€ 3.350,-</span><a href="https://wa.me/31655167456?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20Taxus%20baccata%20nr.%201028." target="_blank" rel="noopener">Vraag ernaar<span class="d-only"> via WhatsApp</span></a></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kop"><h2>Levering</h2></div>
+    <div class="info">
+      <div><h3>Bomen in pot</h3><p>Bomen in pot of container kunnen het hele jaar geleverd en geplant worden.</p></div>
+      <div><h3>Bomen uit de volle grond</h3><p>Deze kunnen alleen verplant worden als ze in rust zijn, van half oktober tot half april. Bomen die u in de zomer uitkiest, reserveren we en maken we daarna klaar voor levering.</p></div>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop"><h2>Maak een afspraak op de kwekerij</h2><p>Wilt u onze niwaki in het echt zien of heeft u een vraag? App of bel ons, dan plannen we samen een moment.</p></div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Niwaki G.C. tuinbonsai</h3>
+        <p>App uw vraag voor een vlot antwoord. Stuur gerust een foto van uw tuin mee.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg><a href="https://wa.me/31655167456?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken%20om%20de%20kwekerij%20te%20bezoeken." target="_blank" rel="noopener">06 55 16 74 56 (ook WhatsApp)</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@niwaki-tuinbonsai.nl">info@niwaki-tuinbonsai.nl</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Niwaki+tuinbonsai+Bovenstraat+83+Hoeven" target="_blank" rel="noopener">Bovenstraat 83, Hoeven</a></div>
+        <div class="knoppen">
+          <a class="btn btn--licht" href="https://wa.me/31655167456?text=Hallo%2C%20ik%20wil%20graag%20een%20afspraak%20maken%20om%20de%20kwekerij%20te%20bezoeken." target="_blank" rel="noopener">Afspraak maken</a>
+          <a class="btn btn--rand" href="tel:+31655167456">Bellen</a>
+        </div>
+      </div>
+      <div class="tijden">
+        <h3>Goed om te weten</h3>
+        <ul>
+          <li><span>Bezoek kwekerij</span><span>alleen op afspraak</span></li>
+          <li><span>Bomen in pot</span><span>het hele jaar leverbaar</span></li>
+          <li><span>Bomen uit de volle grond</span><span>half oktober tot half april</span></li>
+        </ul>
+        <p>Bomen uit de volle grond kunnen alleen verplant worden als ze in rust zijn. In de zomer uitgekozen bomen leveren we vanaf half oktober.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <span class="f-logo"><img src="../img/e1240fa09ebd.png" alt="Niwaki G.C."></span>
+        <p>Kleinschalige kwekerij in Hoeven, gespecialiseerd in de teelt en import van exclusieve Japanse vormbomen. Bezoek op afspraak.</p>
+      </div>
+      <div class="f-links">
+        <h4>Onze niwaki</h4>
+        <a href="../onze-niwaki/" aria-current="page">Pinus</a>
+        <a href="../onze-niwaki/" aria-current="page">Taxus</a>
+        <a href="../onze-niwaki/" aria-current="page">Larix en beuk</a>
+        <a href="../#gereedschap">Gereedschap</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31655167456">06 55 16 74 56</a>
+        <a href="mailto:info@niwaki-tuinbonsai.nl">info@niwaki-tuinbonsai.nl</a>
+        <span>Bovenstraat 83, Hoeven</span>
+        <a href="https://www.youtube.com/@niwaki-tuinbonsai" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© Niwaki G.C. tuinbonsai</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<div class="popup" id="popup" aria-hidden="true">
+  <div class="popup-doos" role="dialog" aria-modal="true" aria-labelledby="p-titel">
+    <button class="sluit" aria-label="Sluiten">×</button>
+    <img id="p-foto" src="" alt="">
+    <div class="popup-info">
+      <h3 id="p-titel"></h3>
+      <span class="latijn" id="p-latijn"></span>
+      <p id="p-tekst"></p>
+      <ul class="lijst" id="p-lijst"></ul>
+      <div class="knoppen"><a class="btn" id="p-knop" href="#" target="_blank" rel="noopener">Vraag naar deze soort</a></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Popup per soort (teksten van de huidige site)
+  const soorten = {
+    parviflora: ['Japanse witte den', 'Pinus parviflora', 'De keizer onder de tuinbonsai. Deze fijne vijfnaaldige den heeft groen-blauwe naalden en een grijze, later afschilferende bast. Hij groeit langzaam.',
+      [['Winterhard', 'tot -25 °C'], ['Standplaats', 'open, zonnig en winderig'], ['Bodem', 'goed doorlatend, pH-neutraal'], ['Onderhoud', 'kaarsen knippen in april/mei'], ['Prijs', 'op aanvraag']]],
+    taxus: ['Venijnboom', 'Taxus baccata & Taxus cuspidata', 'Een langzaam groeiende boom met zeer donkergroene naaldjes. De bast bladdert af, waardoor een mooi kleurenspel op de stam ontstaat. Op volwassen leeftijd kan hij licht-rode vruchtjes dragen.',
+      [['Winterhard', 'tot -20 °C'], ['Standplaats', 'zon tot halfschaduw'], ['Bodem', 'goed gedraineerd'], ['Onderhoud', 'knippen vanaf half mei en in sept./okt.'], ['Prijs', 'volle grond vanaf € 750,-']]],
+    sylvestris: ['Grove den', 'Pinus sylvestris', 'Inheems in Europa en Noord-Azië. Stevige blauwgroene naalden in paren en een grijsbruine bast die in grove stroken afschilfert, wat de boom al snel karakter geeft.',
+      [['Winterhard', 'tot -40 °C'], ['Standplaats', 'veel licht, verdraagt (zee)wind'], ['Bodem', 'goed doorlatend, neutraal tot licht zuur'], ['Onderhoud', 'kaarsen knippen in april/mei'], ['Prijs', 'vanaf € 295,-']]],
+    mugo: ['Bergden', 'Pinus mugo subsp. uncinata', 'Komt oorspronkelijk uit de Pyreneeën en de westelijke Alpen. Stevige donkergroene naalden in bundels van twee en een grijsbruine bast. Er zijn altijd bomen in verschillende stadia beschikbaar.',
+      [['Winterhard', 'tot onder -30 °C'], ['Standplaats', 'zon en wind'], ['Bodem', 'neutraal tot zuur'], ['Onderhoud', 'kaarsen knippen in april/mei'], ['Prijs', 'op aanvraag']]],
+    larix: ['Japanse lork', 'Larix kaempferi', 'Een mooi contrast tussen groenblijvende niwaki. Zachte frisgroene naaldjes in het voorjaar, blauwgroen in de zomer, botergeel in de herfst. In de winter valt de roodbruine bast op.',
+      [['Winterhard', 'tot -25 °C'], ['Standplaats', 'windbestendig, ook zeewind'], ['Bodem', 'rijk en vochthoudend, niet te zuur'], ['Levering', 'uit de volle grond, nov. tot half april'], ['Prijs', 'op aanvraag']]],
+    beuk: ['Beuk & andere soorten', 'Fagus, Nothofagus, Camellia', 'Groene en rode beuk die door het regelmatig knippen in de winter het bruine blad behouden, schijnbeuk met klein glimmend blad en een mooie stam, en camellia met prachtige bloemen. Sommige soorten in kleine aantallen.',
+      [['Rode beuk', 'geschat 100 jaar oud'], ['Schijnbeuk', 'Nothofagus antarctica'], ['Camellia', 'met bloemen'], ['Prijs', 'op aanvraag']]]
+  };
+  const pop = document.getElementById('popup');
+  const sluit = () => { pop.classList.remove('open'); pop.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
+  document.querySelectorAll('[data-popup]').forEach(k => k.addEventListener('click', () => {
+    const [titel, latijn, tekst, items] = soorten[k.dataset.popup], img = k.querySelector('img');
+    document.getElementById('p-titel').textContent = titel;
+    document.getElementById('p-latijn').textContent = latijn;
+    document.getElementById('p-tekst').textContent = tekst;
+    document.getElementById('p-foto').src = img.src; document.getElementById('p-foto').alt = img.alt;
+    document.getElementById('p-lijst').innerHTML = items.map(([n, p]) => `<li><span>${n}</span><b>${p}</b></li>`).join('');
+    document.getElementById('p-knop').href = 'https://wa.me/31655167456?text=' + encodeURIComponent('Hallo, ik heb een vraag over de ' + titel.toLowerCase() + ' (' + latijn + ').');
+    pop.classList.add('open'); pop.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
+  }));
+  pop.addEventListener('click', e => { if (e.target === pop || e.target.closest('.sluit')) sluit(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') sluit(); });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
