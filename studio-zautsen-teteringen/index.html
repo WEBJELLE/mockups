@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://webjelle.github.io/mockups/studio-zautsen-teteringen/">
+<meta property="og:title" content="Studio Zautsen | Lichtobjecten, kunst en creatieve workshops in Teteringen">
+<meta property="og:description" content="Het atelier van Yvon Zautsen in Teteringen, vlak bij Breda: lichtobjecten, eigen werk en creatieve workshops en teammiddagen in kleine groepen.">
+<meta property="og:image" content="https://webjelle.github.io/mockups/studio-zautsen-teteringen/og.jpg">
+<meta property="og:image:secure_url" content="https://webjelle.github.io/mockups/studio-zautsen-teteringen/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Zautsen | Lichtobjecten, kunst en creatieve workshops in Teteringen</title>
+<meta name="description" content="Het atelier van Yvon Zautsen in Teteringen, vlak bij Breda: lichtobjecten, eigen werk en creatieve workshops en teammiddagen in kleine groepen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wit:#fff;
+  --grijs:#f5f3ef;
+  --merk:#262626;      /* zwart/antraciet uit het logo */
+  --merk-donker:#101010;
+  --accent:#e3a72f;    /* warm geel, van de gele kasten in het atelier en het keramiek */
+  --tekst:#222;
+  --zacht:#5f5c57;
+  --lijn:#e6e2db;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--tekst);background:var(--wit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+@media(min-width:960px){section{padding:64px 0}}
+.alt{background:var(--grijs)}
+h1,h2,h3,h4{color:var(--merk);font-family:'DM Mono',ui-monospace,monospace;font-weight:500;line-height:1.25}
+h2{font-size:26px}
+@media(min-width:960px){h2{font-size:33px}}
+h3{font-size:19px}
+.kop{max-width:680px;margin-bottom:28px}
+.kop p{margin-top:10px;color:var(--zacht)}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px/1 'DM Sans',sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--merk);background:var(--merk);color:#fff;transition:background .2s,border-color .2s,color .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--merk-donker);border-color:var(--merk-donker)}
+.btn--licht{background:#fff;border-color:#fff;color:var(--merk)}
+.btn--licht:hover{background:var(--grijs);border-color:var(--grijs);color:var(--merk-donker)}
+.btn--rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
+.btn--rand:hover{background:#fff;color:var(--merk);border-color:#fff}
+.btn svg{width:18px;height:18px}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--lijn)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo img{height:38px;width:auto}
+.menu{display:none;list-style:none;gap:30px}
+.menu a{text-decoration:none;font-size:17px;font-weight:700;color:var(--tekst)}
+.menu a:hover{color:var(--merk)}
+.nav-rechts{display:flex;align-items:center;gap:6px}
+.nav .btn{padding:11px 18px;font-size:15px}
+.nav .btn .lang{display:none}
+.hamburger{width:42px;height:42px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer}
+.hamburger span{width:22px;height:2px;background:var(--merk);border-radius:2px}
+.mobiel-menu{display:none;border-top:1px solid var(--lijn);background:#fff}
+.mobiel-menu.open{display:block}
+.mobiel-menu a{display:block;padding:14px 20px;text-decoration:none;font-weight:700;color:var(--tekst);border-bottom:1px solid var(--lijn)}
+@media(min-width:960px){
+  .nav .wrap{height:68px}
+  .logo img{height:46px}
+  .menu{display:flex}
+  .hamburger,.mobiel-menu,.mobiel-menu.open{display:none}
+  .nav .btn{padding:13px 22px;font-size:16px}
+  .nav .btn .lang{display:inline}
+  .nav .btn .kort{display:none}
+}
+
+/* banner */
+.hero{position:relative;padding:0;display:flex;align-items:center;min-height:min(80vh,640px);color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(20,19,17,.86) 0%,rgba(20,19,17,.62) 40%,rgba(20,19,17,0) 70%)}
+.hero .wrap{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:flex-end;gap:40px}
+.hero-tekst{max-width:520px}
+.hero h1{color:#fff;font-size:42px;margin-bottom:16px;letter-spacing:-.02em}
+.hero p{font-size:19px;margin-bottom:26px;color:#f1eee9}
+.hero-review{max-width:330px;background:rgba(255,255,255,.95);color:var(--tekst);border-radius:var(--r);padding:18px 20px;font-size:15.5px;line-height:1.5;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.hero-review b{display:block;margin-top:8px;font-size:14px;color:var(--zacht);font-weight:700}
+@media(max-width:1023px){.hero-review{display:none}}
+@media(max-width:719px){
+  .hero{display:block;padding:0;min-height:0;background:#141311}
+  .hero>img{height:86%;object-position:30% 50%;filter:brightness(1.08) saturate(1.05)}
+  .hero::after{background:linear-gradient(180deg,rgba(20,19,17,0) 0%,rgba(20,19,17,0) 36%,rgba(20,19,17,.72) 60%,#141311 86%)}
+  .hero .wrap{display:block;padding-top:70vw;padding-bottom:28px}
+  .hero h1{font-size:25px;margin-bottom:8px}
+  .hero p{font-size:15.5px;line-height:1.55;margin-bottom:18px}
+  .hero .btn{padding:13px 16px;font-size:15px}
+  .hero .knoppen{gap:10px}
+  .hero-review,.d-only{display:none}
+}
+
+/* swipen op mobiel (desktop blijft een grid) */
+.stipjes{display:none}
+@media(max-width:719px){
+  .wrap .swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 6px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 84%;scroll-snap-align:start}
+  .stipjes{display:flex;justify-content:center;gap:7px;margin-top:14px}
+  .stipjes span{width:7px;height:7px;border-radius:50%;background:var(--lijn);transition:background .2s,width .2s}
+  .stipjes span.aan{width:20px;border-radius:4px;background:var(--merk)}
+}
+
+/* diensten */
+.diensten{display:grid;gap:24px}
+@media(min-width:760px){.diensten{grid-template-columns:repeat(3,1fr)}}
+.kaart{position:relative;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;border:1px solid var(--lijn);box-shadow:0 10px 30px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s}
+.kaart:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.kaart-foto{aspect-ratio:4/3;overflow:hidden}
+.kaart-foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.kaart:hover .kaart-foto img{transform:scale(1.05)}
+.kaart-body{padding:22px 22px 20px;display:flex;flex-direction:column;flex:1}
+.kaart-body h3{font-size:20px;margin-bottom:8px}
+.kaart-body p{font-size:16px;flex:1;color:var(--zacht)}
+.prijs{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--lijn)}
+.prijs strong{font-size:16px;color:var(--merk);font-weight:700}
+.lees{font-size:15px;font-weight:700;color:var(--merk);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.lees svg{width:16px;height:16px}
+.meer{position:absolute;inset:0;background:none;border:0;cursor:pointer;border-radius:18px}
+.meer:focus-visible{outline:2px solid var(--merk);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:759px){
+  .diensten{gap:12px}
+  .diensten .kaart{flex-direction:row;border-radius:14px}
+  .diensten .kaart-foto{flex:0 0 40%;aspect-ratio:auto;min-height:118px;position:relative}.diensten .kaart-foto img{position:absolute;inset:0}
+  .diensten .kaart-body{padding:14px 14px 12px}
+  .diensten .kaart-body h3{font-size:16px;margin-bottom:0}
+  .diensten .kaart-body p{display:none}
+  .diensten .prijs{flex-direction:column;align-items:flex-start;gap:4px;margin-top:auto;padding-top:8px;border-top:0}
+  .diensten .prijs strong{font-size:14px}
+  .diensten .lees{font-size:13.5px}
+}
+
+/* popup */
+.popup{border:0;padding:0;margin:auto;width:min(880px,calc(100% - 32px));border-radius:20px;background:#fff;color:var(--tekst);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.popup::backdrop{background:rgba(20,19,17,.65)}
+.popup[open]{display:flex}
+.pop-grid{flex:1;position:relative;padding-left:40%}
+.pop-foto{position:absolute;left:0;top:0;width:40%;height:100%;object-fit:cover}
+.pop-rechts{display:flex;flex-direction:column;max-height:calc(100dvh - 48px)}
+.pop-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.pop-body{padding:36px 38px 10px}
+.pop-body h3{font-size:24px;margin-bottom:6px;padding-right:40px}
+.pop-sub{font-weight:700;color:var(--merk);margin-bottom:14px}
+.pop-body p{font-size:16.5px;margin-bottom:12px}
+.pop-body h4{font-size:16px;margin:18px 0 8px}
+.pop-lijst{list-style:none;display:grid;gap:7px;margin-bottom:8px}
+.pop-lijst li{position:relative;padding-left:22px;font-size:16px}
+.pop-lijst li::before{content:"";position:absolute;left:3px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pop-noot{font-size:15px!important;color:var(--zacht)}
+.pop-voet{padding:16px 38px calc(18px + env(safe-area-inset-bottom));background:#fff}
+.pop-dicht{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(34,34,34,.7);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2}
+.pop-dicht svg{width:20px;height:20px}
+@media(max-width:699px){
+  .popup{width:100%;max-width:100%;max-height:92dvh;margin:auto 0 0;border-radius:20px 20px 0 0}
+  .pop-grid{padding-left:0;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain}
+  .pop-foto{position:static;width:100%;height:200px}
+  .pop-rechts{max-height:none}
+  .pop-scroll{overflow:visible}
+  .pop-voet{position:sticky;bottom:0;padding:12px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--lijn)}
+  .pop-body{padding:22px 20px 6px}
+  .pop-body h3{font-size:21px;padding-right:0}
+  .pop-voet .btn{width:100%}
+}
+body.lock{overflow:hidden}
+
+/* algemeen: tekst + foto */
+.duo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:56px}}
+.duo p+p{margin-top:12px}
+.duo .lijst{list-style:none;display:grid;gap:8px;margin:10px 0 4px}
+.duo .lijst li{position:relative;padding-left:22px;font-size:16px}
+.duo .lijst li::before{content:"";position:absolute;left:3px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.duo h3.klein{font-size:16.5px;margin-top:20px}
+.duo .btn{margin-top:22px}
+@media(min-width:900px){.duo.omgekeerd>:first-child{order:2}}
+.foto-groot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.citaat{margin-top:22px;padding-left:18px;border-left:4px solid var(--accent);font-family:'DM Mono',monospace;font-size:16.5px;color:var(--merk);line-height:1.5}
+.citaat small{display:block;font-family:'DM Sans',sans-serif;font-size:14.5px;font-weight:700;color:var(--zacht);margin-top:6px}
+
+/* workshops (kaarten met foto) */
+.wsgrid{display:grid;gap:16px}
+@media(min-width:760px){.wsgrid{grid-template-columns:repeat(4,1fr)}}
+.ws{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--lijn);display:flex;flex-direction:column}
+.ws img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ws div{padding:16px 18px 18px}
+.ws h3{font-size:16.5px;margin-bottom:4px}
+.ws p{font-size:15px;color:var(--zacht);line-height:1.5}
+.ws small{display:block;margin-top:8px;font-size:13.5px;font-weight:700;color:var(--merk)}
+.wsgrid.vijf{grid-template-columns:1fr}
+@media(min-width:760px){.wsgrid.vijf{grid-template-columns:repeat(3,1fr)}}
+
+/* reviews */
+.reviews{display:grid;gap:18px}
+@media(min-width:760px){.reviews{grid-template-columns:1fr 1fr}}
+.review{background:#fff;border-radius:var(--r);padding:22px 22px 20px;display:flex;flex-direction:column;border:1px solid var(--lijn)}
+.alt .review{border-color:transparent}
+.review p{font-size:16px;flex:1}
+.review b{display:block;margin-top:14px;font-size:15px;color:var(--merk)}
+.review small{display:block;font-size:14px;color:var(--zacht)}
+.bron{margin-top:18px;font-size:14.5px;color:var(--zacht)}
+
+/* over / feiten */
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.feit{background:var(--grijs);border-radius:12px;padding:14px 16px}
+.feit b{display:block;color:var(--merk);font-size:15.5px;font-weight:700;margin-bottom:2px}
+.feit span{font-size:14.5px;line-height:1.45;display:block;color:var(--zacht)}
+.alt .feit{background:#fff}
+
+/* contact */
+.contact{display:grid;gap:22px}
+@media(min-width:960px){.contact{grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}}
+.kaart-merk{background:var(--merk);color:#fff;border-radius:var(--r);padding:28px 26px}
+.kaart-merk h3{color:#fff;font-size:22px;margin-bottom:8px}
+.kaart-merk p{color:#e4e1dc;margin-bottom:18px}
+.regel{display:flex;gap:14px;align-items:flex-start;padding:8px 0;font-size:16.5px}
+.regel svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--accent)}
+.regel a{text-decoration:none;font-weight:700}
+.regel a:hover{text-decoration:underline}
+.kaart-merk .knoppen{margin-top:18px}
+.formulier{background:#fff;border-radius:18px;padding:28px 24px;border:1px solid var(--lijn)}
+@media(min-width:900px){.formulier{padding:34px 36px}}
+.formulier h3{font-size:22px;margin-bottom:6px}
+.formulier>p{color:var(--zacht);margin-bottom:18px}
+.velden{display:grid;gap:14px}
+.twee{display:grid;gap:14px}
+@media(min-width:360px){.twee{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.veld label{display:block;font-size:15px;font-weight:700;color:var(--tekst);margin-bottom:5px}
+.veld input,.veld select,.veld textarea{width:100%;font:500 16px/1.4 'DM Sans',sans-serif;color:var(--tekst);background:#fff;border:1.5px solid var(--lijn);border-radius:12px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.veld textarea{min-height:110px;resize:vertical}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:none;border-color:var(--merk);box-shadow:0 0 0 3px rgba(38,38,38,.15)}
+.velden .btn{width:100%}
+
+/* doorklikken naar een subpagina */
+.verder{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:700;font-size:16.5px;color:var(--merk);text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:3px}
+.verder:hover{color:var(--merk-donker);border-color:var(--merk)}
+.verder svg{width:17px;height:17px;transition:transform .2s}
+.verder:hover svg{transform:translateX(3px)}
+.menu a[aria-current]{color:var(--merk);box-shadow:inset 0 -2px 0 var(--accent)}
+.mobiel-menu a[aria-current]{color:var(--merk);background:var(--grijs)}
+
+/* paginakop (banner van een subpagina) */
+.paginakop{position:relative;padding:0;color:#fff;overflow:hidden;background:#141311}
+.paginakop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.paginakop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,19,17,.84) 0%,rgba(20,19,17,.58) 45%,rgba(20,19,17,.05) 78%)}
+.paginakop .wrap{position:relative;z-index:1;min-height:380px;display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+.paginakop h1{color:#fff;font-size:40px;max-width:640px;margin-bottom:12px;letter-spacing:-.02em}
+.paginakop p{max-width:560px;font-size:18.5px;color:#f1eee9;margin-bottom:24px}
+@media(max-width:719px){
+  .paginakop>img{height:72%;filter:brightness(1.08) saturate(1.05)}
+  .paginakop::after{background:linear-gradient(180deg,rgba(20,19,17,0) 0%,rgba(20,19,17,0) 34%,rgba(20,19,17,.75) 56%,#141311 72%)}
+  .paginakop .wrap{min-height:0;display:block;padding-top:54vw;padding-bottom:26px}
+  .paginakop h1{font-size:25px;margin-bottom:8px}
+  .paginakop p{font-size:15.5px;line-height:1.55;margin-bottom:16px}
+  .paginakop .btn{padding:13px 16px;font-size:15px}
+}
+
+/* projecten (lichtobjecten) */
+.werken{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.werken{grid-template-columns:repeat(3,1fr);gap:18px}}
+.werk img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.werk h3{font-size:16px;margin:10px 0 2px}
+.werk p{font-size:14.5px;color:var(--zacht);line-height:1.5}
+.werk.hoog img{aspect-ratio:3/4}
+@media(max-width:559px){.werk p{display:none}}
+.vrij{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.vrij{grid-template-columns:repeat(4,1fr);gap:16px}}
+.vrij img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+
+/* footer */
+footer{background:var(--wit);border-top:1px solid var(--lijn);padding:40px 0 22px;font-size:15.5px;color:var(--zacht)}
+.f-grid{display:grid;gap:26px}
+@media(min-width:860px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media(max-width:859px){.f-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.f-grid>:first-child{grid-column:1/-1}}
+.f-logo{height:44px;width:auto;margin-bottom:12px}
+footer h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px;margin-bottom:10px;color:var(--tekst)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--merk)}
+.f-links a,.f-links span{display:block;padding:2px 0}
+.f-onder{margin-top:30px;padding-top:16px;border-top:1px solid var(--lijn);font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="./" aria-current="page" class="logo" aria-label="Studio Zautsen, naar de homepage"><img src="img/08ad508125f1.jpg" alt="Studio Zautsen, waar creativiteit, natuur &amp; aandacht samenkomen"></a>
+    <ul class="menu">
+      <li><a href="workshops/">Workshops</a></li>
+      <li><a href="lichtobjecten/">Lichtobjecten</a></li>
+      <li><a href="./#over">Over Yvon</a></li>
+    </ul>
+    <div class="nav-rechts">
+      <a class="btn" href="#contact"><span class="kort">Contact</span><span class="lang">Neem contact op</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobiel-menu" id="mobielMenu">
+    <a href="./" aria-current="page">Home</a>
+    <a href="workshops/">Workshops</a>
+    <a href="lichtobjecten/">Lichtobjecten</a>
+    <a href="./#over">Over Yvon</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- inhoud -->
+<section class="hero">
+  <img src="img/1ac230c3b9dc.jpg" alt="Yvon Zautsen aan de werktafel in haar atelier">
+  <div class="wrap">
+    <div class="hero-tekst">
+      <h1>Waar creativiteit, natuur en aandacht samenkomen</h1>
+      <p>Het atelier van Yvon Zautsen in Teteringen, vlak bij Breda. Lichtobjecten, eigen werk en creatieve workshops in kleine groepen<span class="d-only">, in een atelier aan een grote tuin</span>.</p>
+      <div class="knoppen">
+        <a class="btn btn--licht" href="#contact">Neem contact op</a>
+        <a class="btn btn--rand" href="tel:+31610731752">Bel direct</a>
+      </div>
+    </div></div>
+</section>
+
+<section id="aanbod">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Wat kun je bij Studio Zautsen doen?</h2>
+      <p>Zelf aan de slag in het atelier, met je team een middag eruit, of kijken naar het werk van Yvon.</p>
+    </div>
+    <div class="diensten">
+      <article class="kaart" data-dienst="workshops">
+        <div class="kaart-foto"><img src="img/a6ab754a5d15.jpg" alt="Zelfgemaakt geel keramiek met bladafdrukken" loading="lazy"></div>
+        <div class="kaart-body">
+          <h3>Workshops en cursussen</h3>
+          <p>Keramiek, etsen en papier. Je leert een techniek en maakt iets moois om mee naar huis te nemen.</p>
+          <div class="prijs"><strong>Maximaal 6 personen</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+        <button class="meer" type="button"><span class="sr">Meer over workshops en cursussen</span></button>
+      </article>
+      <article class="kaart" data-dienst="teammiddag">
+        <div class="kaart-foto"><img src="img/f6d3bfa87839.jpg" alt="Bladeren en takjes uit de tuin op tafel" loading="lazy"></div>
+        <div class="kaart-body">
+          <h3>Creatieve teammiddag</h3>
+          <p>Even weg van de vergaderzaal: koffie, een wandeling door de tuin en een paar uur creatief bezig.</p>
+          <div class="prijs"><strong>Teams van 4 tot 8</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+        <button class="meer" type="button"><span class="sr">Meer over de creatieve teammiddag</span></button>
+      </article>
+      <article class="kaart" data-dienst="lichtobjecten">
+        <div class="kaart-foto"><img src="img/71e29fb2e66b.jpg" alt="Drie lichtobjecten in oranje en bruin" loading="lazy" style="object-position:50% 40%"></div>
+        <div class="kaart-body">
+          <h3>Lichtobjecten en kunst</h3>
+          <p>Eigenzinnige lichtobjecten, tekeningen, keramiek en grafiek, met licht en schaduw als vertrekpunt.</p>
+          <div class="prijs"><strong>Bekijk het werk</strong><span class="lees">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+        <button class="meer" type="button"><span class="sr">Meer over lichtobjecten en kunst</span></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="workshops">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Geen haast, wel vieze handen</h2>
+      <p>Geen prestatiedruk, maar het plezier van het maken. Een greep uit de workshops en cursussen.</p>
+    </div>
+    <div class="wsgrid swipe">
+      <div class="ws"><img src="img/a6ab754a5d15.jpg" alt="Gele keramieken kom en bord met bladafdruk" loading="lazy"><div><h3>Cursus keramiek</h3><p>Van blad tot tapas-set, in 5 bijeenkomsten.</p></div></div>
+      <div class="ws"><img src="img/b33b338ff1ab.jpg" alt="Etagère van keramiek met bladafdrukken" loading="lazy"><div><h3>Kunst op je bord</h3><p>Maak een kleurrijke etagère, helemaal zelf vormgegeven.</p></div></div>
+      <div class="ws"><img src="img/0ff149659c8f.jpg" alt="Inkt rollen op een etsplaat" loading="lazy"><div><h3>Cursus etsen</h3><p>Etsen zonder zuur: klassieke diepdruktechniek in een modern jasje.</p></div></div>
+      <div class="ws"><img src="img/f7be80798f38.jpg" alt="Botanisch kunstboek met bladafdrukken" loading="lazy"><div><h3>Botanisch kunstboek</h3><p>De natuur combineren met het ambacht van boekbinden.</p></div></div>
+    </div>
+    <a class="verder" href="workshops/">Alle workshops en cursussen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Wat deelnemers zeggen</h2>
+    </div>
+    <div class="reviews swipe">
+      <div class="review"><p>"Een cursus keramiek volgen bij Yvon is een groot plezier. Ze is niet alleen een bevlogen docent die zorgvuldig alles uitlegt, ze is ook heel kundig in haar vak en komt spontaan en creatief met oplossingen als je even vastloopt of niet weet hoe je iets moet aanpakken. (…) De locatie is idyllisch, je hebt echt het gevoel dat je even in een kunstenaarsuniversum terechtkomt."</p><b>Anne</b><small>Cursus keramiek</small></div>
+      <div class="review"><p>"Ik heb de workshop als heel ontspannen en leerzaam ervaren. Je gaat met iets origineels en tastbaars naar huis en je wordt uitgenodigd om je creativiteit te laten stromen. In een fijne omgeving, met input uit een prachtige tuin."</p><b>Jenna</b><small>Workshop</small></div>
+      <div class="review"><p>"Vandaag een workshop gevolgd bij Yvon. Lekker bezig zijn met papier, verf en bladeren. Met als resultaat een leuk boekje. Een paar uur uit je hoofd en met een boekje en inspiratie naar huis."</p><b>Joke</b><small>Workshop botanisch kunstboek</small></div>
+      <div class="review"><p>"Ik ken Yvon als een bevlogen kunstenaar die zich helemaal inzet de lessen tiptop te verzorgen! Deze workshop ook weer goed en veel geleerd!"</p><b>Monique</b><small>Workshop</small></div>
+    </div>
+    <p class="bron">Reacties van deelnemers, overgenomen van studiozautsen.nl.</p>
+  </div>
+</section>
+
+<section class="alt" id="lichtobjecten">
+  <div class="wrap duo">
+    <div class="foto-groot"><img src="img/ba2ad750566a.jpg" alt="Lichtobject Brains, een grote glazen hanglamp in een zaal met hoge ramen" loading="lazy" style="aspect-ratio:3/2"></div>
+    <div>
+      <h2>Licht, schaduw, vorm en ruimte</h2>
+      <p style="margin-top:14px">In haar atelier onderzoekt Yvon hoe vorm, materiaal en licht elkaar beïnvloeden. Zo ontstaan eigenzinnige lichtobjecten die zowel met als zonder licht een bijzondere uitstraling hebben.</p>
+      <p>Brains, een lichtobject van 2,2 meter, maakte ze in opdracht van de Universiteit Leiden.</p>
+      <a class="verder" href="lichtobjecten/">Bekijk de lichtobjecten <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="over">
+  <div class="wrap duo">
+    <div class="foto-groot"><img src="img/8266fb96ce4d.jpg" alt="De Grasshopper, een zelfgebouwde caravan op het gazon in de tuin van het atelier" loading="lazy"></div>
+    <div>
+      <h2>Over Yvon</h2>
+      <p style="margin-top:14px">Yvon Zautsen is autonoom vormgever en kunstenaar, opgeleid aan Kunstacademie St. Joost. Haar werk liet ze meerdere keren zien tijdens de Dutch Design Week, onder andere bij Piet Hein Eek.</p>
+      <p>Het atelier is onderdeel van haar huis en tuin in Teteringen. Hier maakt ze haar eigen werk en geeft ze workshops en teammiddagen, in kleine groepen, met aandacht voor wat je maakt en voor elkaar.</p>
+      <div class="feiten">
+        <div class="feit"><b>Atelier aan huis</b><span>Teteringen, zo'n 10 minuten van het centrum van Breda</span></div>
+        <div class="feit"><b>Kleine groepen</b><span>maximaal zes personen, dus tijd voor ieder</span></div>
+        <div class="feit"><b>Grote bloementuin</b><span>2000 m², met thee in de zon bij mooi weer</span></div>
+        <div class="feit"><b>In de krant</b><span>reportage over de tuin in BN DeStem</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /inhoud -->
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="kop">
+      <h2>Neem contact op</h2>
+      <p>Zin om te maken, of wil je met je team langskomen? Bel of stuur een bericht, ik denk graag met je mee.</p>
+    </div>
+    <div class="contact">
+      <div class="kaart-merk">
+        <h3>Liever even bellen?</h3>
+        <p>Je kunt direct bellen of appen voor een workshop, een teammiddag of een vraag over het werk.</p>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+31610731752">06 10 73 17 52</a></div>
+        <div class="regel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Hoolstraat+24+Teteringen" target="_blank" rel="noopener">Hoolstraat 24<br>4847 AC Teteringen</a></div>
+        <div class="knoppen"><a class="btn btn--licht" href="tel:+31610731752">Bel direct</a></div>
+      </div>
+      <form class="formulier" id="aanvraag">
+        <h3>Stuur een bericht</h3>
+        <p>Je bericht komt via WhatsApp direct bij Yvon terecht.</p>
+        <div class="velden">
+          <div class="twee">
+            <div class="veld"><label for="f-naam">Naam</label><input id="f-naam" name="naam" autocomplete="name" required></div>
+            <div class="veld"><label for="f-tel">Telefoon</label><input id="f-tel" name="telefoon" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="veld"><label for="f-over">Waar gaat het over?</label>
+            <select id="f-over" name="onderwerp"><option>Workshop of cursus</option><option>Creatieve teammiddag</option><option>Lichtobjecten of kunst</option><option>Iets anders</option></select>
+          </div>
+          <div class="veld"><label for="f-bericht">Bericht</label><textarea id="f-bericht" name="bericht" placeholder="Vertel kort wat je zoekt..."></textarea></div>
+          <button class="btn" type="submit">Stuur een bericht</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="img/08ad508125f1.jpg" alt="Studio Zautsen">
+        <p>Kunstenaarsatelier in Teteringen, bij Breda: lichtobjecten, autonoom werk en creatieve workshops.</p>
+      </div>
+      <div class="f-links">
+        <h4>Menu</h4>
+        <a href="workshops/">Workshops</a>
+        <a href="lichtobjecten/">Lichtobjecten</a>
+        <a href="./#over">Over Yvon</a>
+      </div>
+      <div class="f-links">
+        <h4>Contact</h4>
+        <a href="tel:+31610731752">06 10 73 17 52</a>
+        <span>Hoolstraat 24, Teteringen</span>
+        <a href="https://www.instagram.com/workshop.studiozautsen/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/studiozautsen" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="f-onder"><span>© 2026 Studio Zautsen</span><span>Voorbeeldontwerp</span></div>
+  </div>
+</footer>
+
+<dialog class="popup" id="popup" aria-labelledby="popTitel">
+  <button class="pop-dicht" type="button" aria-label="Sluiten" data-dicht><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="pop-grid">
+    <img class="pop-foto" id="popFoto" src="" alt="">
+    <div class="pop-rechts">
+      <div class="pop-scroll">
+        <div class="pop-body">
+          <h3 id="popTitel"></h3>
+          <p class="pop-sub" id="popSub"></p>
+          <div id="popTekst"></div>
+          <h4 id="popKop"></h4>
+          <ul class="pop-lijst" id="popLijst"></ul>
+          <p class="pop-noot" id="popNoot"></p>
+        </div>
+      </div>
+      <div class="pop-voet">
+        <a class="btn" href="#contact" data-dicht>Neem contact op <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const hb = document.getElementById('hamburger'), mm = document.getElementById('mobielMenu');
+  hb.addEventListener('click', () => { const open = mm.classList.toggle('open'); hb.setAttribute('aria-expanded', open); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); hb.setAttribute('aria-expanded', false); }));
+
+  // Swipe-rijen op mobiel: stipjes eronder die meelopen
+  document.querySelectorAll('.swipe').forEach(rij => {
+    const kids = [...rij.children], dots = document.createElement('div');
+    dots.className = 'stipjes';
+    dots.innerHTML = kids.map(() => '<span></span>').join('');
+    rij.after(dots);
+    const zet = () => {
+      const eind = rij.scrollLeft >= rij.scrollWidth - rij.clientWidth - 4;
+      const i = eind ? kids.length - 1 : Math.round(rij.scrollLeft / (kids[1] ? kids[1].offsetLeft - kids[0].offsetLeft : 1));
+      [...dots.children].forEach((d, j) => d.classList.toggle('aan', j === Math.min(i, kids.length - 1)));
+    };
+    rij.addEventListener('scroll', zet, {passive: true});
+    zet();
+  });
+
+  // Teksten komen van studiozautsen.nl (Creatieve Workshops Breda, Creatieve Teammiddag, Unieke Lichtobjecten, Over Studio Zautsen)
+  const DIENST = {
+    workshops: {
+      titel: 'Workshops en cursussen', sub: 'Maximaal zes personen per groep',
+      tekst: ['In het atelier in Teteringen, aan een grote tuin, leer je werken met klei, papier, inkt en materialen uit de natuur. Je leert een techniek en krijgt duidelijke handvatten om zelf aan de slag te gaan. Binnen die kaders is er alle ruimte voor je eigen vorm, kleur en ideeën.',
+              'Je hoeft geen kunstenaar te zijn om mee te doen.'],
+      kop: 'Bijvoorbeeld',
+      lijst: ['Cursus keramiek: van blad tot tapas-set', 'Keramiek workshop: kunst op je bord, een kleurrijke etagère', 'Cursus etsen: etsen zonder zuur', 'Botanisch kunstboek maken', 'Kleine handvormen: een beeldje van je hond of een persoonlijk theekopje'],
+      noot: 'Een eigen groep van 4 tot 6 personen kan bij een deel van de workshops en cursussen ook.',
+      foto: 'tapas'
+    },
+    teammiddag: {
+      titel: 'Creatieve teammiddag', sub: 'Voor teams van 4 tot 8 personen',
+      tekst: ['Geen vergaderzaal en geen schermen, maar een inspirerende omgeving waar rust, natuur en creativiteit samenkomen. Je team heeft het atelier en de tuin exclusief voor zich. Je hebt geen creatieve ervaring nodig.'],
+      kop: 'Zo ziet de middag eruit',
+      lijst: ['Koffie, thee en zelfgemaakte Limburgse vlaai', 'Een wandeling door de tuin van 2000 m²', 'Een paar uur aan de slag in het atelier, bijvoorbeeld printen met bladeren of etsen', 'Een borrel en een huisgemaakt hapje bij de Grasshopper, een zelfgebouwde caravan op het gazon'],
+      noot: 'Inclusief alle materialen, koffie, thee, vlaai, borrel en hapje.',
+      foto: 'bladeren'
+    },
+    lichtobjecten: {
+      titel: 'Lichtobjecten en kunst', sub: 'Licht, schaduw, vorm en ruimte',
+      tekst: ['Yvon zoekt vanuit een beeld of idee naar de juiste materialen en technieken. Ze maakt lichtobjecten met een tactiel en poëtisch karakter, waarbij licht en schaduw een belangrijke rol spelen.',
+              'Daarnaast maakt ze tekeningen, keramiek en grafiek, en ontwerpt ze eigen concepten zoals de Grasshopper caravan.'],
+      kop: 'Bekijk bijvoorbeeld',
+      lijst: ['Brains, 2,2 meter, in opdracht van de Universiteit Leiden', 'Overbelicht, over de kracht van één enkele lichtbron', 'Takkenlampen en lichtkubussen'],
+      noot: 'Op de pagina Lichtobjecten staat meer werk.',
+      foto: 'wachters'
+    }
+  };
+  const pop = document.getElementById('popup');
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  function openDienst(kaart) {
+    const d = DIENST[kaart.dataset.dienst], img = kaart.querySelector('img');
+    document.getElementById('popFoto').src = img.src;
+    document.getElementById('popFoto').alt = img.alt;
+    document.getElementById('popTitel').textContent = d.titel;
+    document.getElementById('popSub').textContent = d.sub;
+    document.getElementById('popTekst').innerHTML = d.tekst.map(t => `<p>${esc(t)}</p>`).join('');
+    document.getElementById('popKop').textContent = d.kop;
+    document.getElementById('popLijst').innerHTML = d.lijst.map(t => `<li>${esc(t)}</li>`).join('');
+    document.getElementById('popNoot').textContent = d.noot;
+    pop.querySelector('.pop-scroll').scrollTop = 0;
+    pop.querySelector('.pop-grid').scrollTop = 0;
+    pop.showModal();
+    document.body.classList.add('lock');
+  }
+  document.querySelectorAll('.kaart[data-dienst]').forEach(k => k.addEventListener('click', () => openDienst(k)));
+  pop.addEventListener('close', () => document.body.classList.remove('lock'));
+  pop.addEventListener('click', e => { if (e.target === pop) pop.close(); });
+  pop.querySelectorAll('[data-dicht]').forEach(b => b.addEventListener('click', () => pop.close()));
+
+  // Onderwerp in het formulier alvast goed zetten
+  const onderwerp = {'workshops': 'Workshop of cursus', 'lichtobjecten': 'Lichtobjecten of kunst'};
+  Object.entries(onderwerp).forEach(([pad, keuze]) => { if (location.pathname.includes('/' + pad + '/')) document.getElementById('f-over').value = keuze; });
+
+  // Formulier: opent WhatsApp met het ingevulde bericht
+  document.getElementById('aanvraag').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    const tekst = `Hoi Yvon, ik heb een vraag over: ${d.onderwerp}.\n\n${d.bericht}\n\nGroet, ${d.naam} ${d.telefoon}`;
+    window.open('https://wa.me/31610731752?text=' + encodeURIComponent(tekst), '_blank');
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d1c7123fa8948b7a1e419db9d6f201a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
